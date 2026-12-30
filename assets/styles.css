@@ -57,7 +57,7 @@ summary{font-weight:750;color:var(--berry);cursor:pointer;padding:14px 0;min-hei
 ol.steps li,ul.tight li{margin:.45em 0}
 footer.site{background:var(--berry);color:#f3cfd9;padding:44px 0 34px;margin-top:20px}
 footer.site a{color:#fbe3c8}.footgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:26px}
-footer h3{color:#fff;margin-top:0}footer ul{list-style:none;padding:0;margin:0}footer li{margin:.5em 0}
+footer h2,footer h3{color:#fff;margin-top:0}footer ul{list-style:none;padding:0;margin:0}footer li{margin:.5em 0}
 .small{font-size:.9rem;color:var(--muted)}footer .small{color:#e0aebc}
 [hidden]{display:none!important}
 @media(max-width:640px){body{font-size:16px}.calc{padding:20px 16px}.hero{padding:44px 0 40px}.nav{gap:6px}.nav nav a{padding:8px 9px;font-size:.9rem}main{padding:30px 0 48px}.btn{flex:1}}
@@ -66,3 +66,4 @@ footer h3{color:#fff;margin-top:0}footer ul{list-style:none;padding:0;margin:0}f
 body.print-plan main .wrap>*{display:none!important}body.print-plan main .wrap>h1,body.print-plan main .wrap>.calc{display:block!important}body.print-plan .calc>*{display:none!important}body.print-plan .calc>.results,body.print-plan .calc>.shop{display:block!important}}
 
 .logo-mark{width:38px;height:38px;border-radius:10px;flex:none;display:block}
+footer h2{font-size:1.17rem;letter-spacing:normal;line-height:1.3}
