@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crochet Circle Calculator — Flat Circle Increases</title>
+<meta name="description" content="Crochet circle calculator: stitch and size in, every round written out with staggered increases, for flat circles in sc, hdc, dc and treble.">
+<link rel="canonical" href="https://crochet.devtechlabs.xyz/circle-increase-calculator/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#6d213c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Crochet Calculators by DevTech Labs">
+<meta property="og:title" content="Crochet Circle Calculator — Flat Circle Increases">
+<meta property="og:description" content="Crochet circle calculator: stitch and size in, every round written out with staggered increases, for flat circles in sc, hdc, dc and treble.">
+<meta property="og:url" content="https://crochet.devtechlabs.xyz/circle-increase-calculator/">
+<meta property="og:image" content="https://crochet.devtechlabs.xyz/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://crochet.devtechlabs.xyz/og.png">
+<meta name="twitter:title" content="Crochet Circle Calculator — Flat Circle Increases">
+<meta name="twitter:description" content="Crochet circle calculator: stitch and size in, every round written out with staggered increases, for flat circles in sc, hdc, dc and treble.">
+<link rel="stylesheet" href="/assets/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://crochet.devtechlabs.xyz/"}, {"@type": "ListItem", "position": 2, "name": "Circle increase calculator", "item": "https://crochet.devtechlabs.xyz/circle-increase-calculator/"}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="brand" href="/"><img class="logo-mark" src="/logo.svg" width="38" height="38" alt="" aria-hidden="true"><span>Crochet Calculators<small>by DevTech Labs</small></span></a>
+<nav aria-label="Main"><a href="/blanket-size-calculator/">Blanket</a><a href="/yarn-calculator/">Yarn</a><a href="/gauge-calculator/">Gauge</a><a href="/circle-increase-calculator/" aria-current="page">Circle</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="/">Home</a> › Circle increase calculator</p>
+<h1>Crochet circle calculator: flat-circle increases, round by round</h1>
+<div class="tip"><p><strong>Quick answer:</strong> a flat single-crochet circle adds <strong>6 stitches every round</strong> — 6, 12, 18, 24, 30… Half double adds 8, double crochet 12, treble 16. Round 5 in single crochet is <strong>(3 sc, inc) × 6 = 30 stitches</strong>. Stagger the increases on alternate rounds and the circle stays round instead of growing six corners.</p></div>
+<p class="lede">Pick your stitch, then say how many rounds — or the diameter you want, with your row gauge. Every round is written out in pattern language, with the stitch count to check against, ready to copy into your project notes.</p>
+<section class="calc" aria-label="Circle increase calculator">
+<h2>Calculate your circle</h2>
+<fieldset><legend>Work out by</legend><div class="seg">
+<label><input type="radio" name="mode" value="rounds" checked><span>Number of rounds</span></label>
+<label><input type="radio" name="mode" value="diameter"><span>Target diameter</span></label>
+</div></fieldset>
+<div class="fields compact">
+<div class="field"><label for="stitch">Stitch (US terms)</label><select id="stitch">
+<option value="sc" selected>Single crochet (sc) — 6 per round</option>
+<option value="hdc">Half double crochet (hdc) — 8 per round</option>
+<option value="dc">Double crochet (dc) — 12 per round</option>
+<option value="tr">Treble crochet (tr) — 16 per round</option>
+</select></div>
+<div class="field" id="rounds-wrap"><label for="rounds">Rounds<span class="hint">Including the magic-ring round</span></label><input id="rounds" type="number" inputmode="numeric" min="1" max="60" step="1" value="10"></div>
+<div class="field" id="diameter-wrap" hidden><label for="diameter">Target diameter (inches)<span class="hint">Finished circle, edge to edge</span></label><input id="diameter" type="number" inputmode="decimal" min="0" step="0.5" value="8"></div>
+<div class="field"><label for="row-gauge">Your row gauge<span class="hint">Rows per 4 inches in your swatch — sets the size estimate</span></label><input id="row-gauge" type="number" inputmode="decimal" min="0" step="0.5" value="20"></div>
+<div class="field"><label for="stagger">Increase placement</label><select id="stagger">
+<option value="stagger" selected>Staggered — rounder circle</option>
+<option value="lined">Lined up — classic pattern style</option>
+</select></div>
+</div>
+<div class="results" aria-live="polite">
+<p class="big" id="r-head">10 rounds, 60 stitches in the last round</p>
+<p id="r-sub" style="margin:.2em 0"></p>
+<div class="result-grid">
+<div class="stat"><b id="r-rounds">10</b><span>Rounds to work</span></div>
+<div class="stat"><b id="r-sts">60 sts</b><span>Stitches in final round</span></div>
+<div class="stat"><b id="r-size">—</b><span>Estimated diameter at your row gauge</span></div>
+</div>
+<div id="round-list"></div>
+</div>
+<div class="shop"><h3>Your project plan</h3>
+<p class="small">Copy the rounds into your notes, or print just the plan for your project bag. Your inputs save automatically on this device (localStorage only — see the <a href="/cookie-policy/">cookie policy</a>).</p>
+<p class="small" id="saved-note"></p>
+<pre id="project-plan" aria-live="polite"></pre>
+<div class="btnrow"><button class="btn" id="copy-plan" type="button">Copy project plan</button><button class="btn secondary" id="print-plan" type="button">Print project plan</button><button class="btn secondary" id="clear-saved" type="button">Clear saved project</button></div></div>
+</section>
+<h2>How a flat circle works</h2>
+<p>Each round makes the circle one stitch taller in every direction, so the edge has to grow by the same amount every round — and that amount is set by how tall your stitch is compared with how wide. Single crochet is nearly square, and the geometry (circumference grows by 2π times the radius growth) lands near six stitch-widths, so six increases per round lie flat. Taller stitches grow the radius faster, so half double needs eight, double twelve, treble sixteen. Start with that number in a magic ring, add that number every round, and put one more plain stitch between increases each time.</p>
+<div class="formula">Stitches in round r = increases per round × r
+Round r instruction = (r − 2 plain stitches, inc) repeated, increases-per-round times
+Rounds for a diameter = (diameter ÷ 2) × rows per inch</div>
+<h2>Worked examples</h2>
+<h3>Example 1 — a 10-round single-crochet circle</h3>
+<p>Counts run 6, 12, 18 … 60. At a row gauge of 20 rows per 4 inches (5 rows per inch), 10 rounds reach about <strong>4 inches across</strong> — each round adds 0.2 inch to the radius, 0.4 inch to the diameter. This is the classic amigurumi head start and the base of most crochet baskets.</p>
+<h3>Example 2 — an 8-inch double-crochet circle</h3>
+<p>Double crochet adds 12 per round. At 10 rows per 4 inches (2.5 rows per inch), an 8-inch diameter needs (8 ÷ 2) × 2.5 = <strong>10 rounds</strong>, ending at 120 stitches. Same rounds as example 1, double the size — stitch height, not effort, sets the scale.</p>
+<h3>Example 3 — why staggering matters</h3>
+<p>Worked lined up, round 5 is (3 sc, inc) × 6 and every increase sits directly above the one below, so six points grow: a hexagon wearing a circle's clothes. Staggered, the same round is sc 2, inc, (3 sc, inc) × 5, sc 1 — identical counts, but the increases move around and the edge stays round. Blocking hides a mild hexagon; staggering prevents it.</p>
+<h2>Increase chart</h2>
+<div class="tablewrap"><table><thead><tr><th class="num">Round</th><th class="num">Single crochet (+6)</th><th class="num">Half double (+8)</th><th class="num">Double (+12)</th><th class="num">Treble (+16)</th></tr></thead><tbody>
+<tr><td class="num">1</td><td class="num">6</td><td class="num">8</td><td class="num">12</td><td class="num">16</td></tr>
+<tr><td class="num">2</td><td class="num">12</td><td class="num">16</td><td class="num">24</td><td class="num">32</td></tr>
+<tr><td class="num">3</td><td class="num">18</td><td class="num">24</td><td class="num">36</td><td class="num">48</td></tr>
+<tr><td class="num">5</td><td class="num">30</td><td class="num">40</td><td class="num">60</td><td class="num">80</td></tr>
+<tr><td class="num">8</td><td class="num">48</td><td class="num">64</td><td class="num">96</td><td class="num">128</td></tr>
+<tr><td class="num">10</td><td class="num">60</td><td class="num">80</td><td class="num">120</td><td class="num">160</td></tr>
+<tr><td class="num">15</td><td class="num">90</td><td class="num">120</td><td class="num">180</td><td class="num">240</td></tr>
+<tr><td class="num">20</td><td class="num">120</td><td class="num">160</td><td class="num">240</td><td class="num">320</td></tr>
+</tbody></table></div>
+<h2>Common mistakes</h2>
+<ul class="tight">
+<li><strong>Ruffling edge:</strong> too many increases for your actual stitch shape — your stitches are shorter relative to their width than average. Drop one increase per round, or go down a hook size.</li>
+<li><strong>Curling into a bowl:</strong> too few increases — your stitches are taller than average. Add one increase per round, or go up a hook size. A bowl is a feature for baskets and hats; it is a bug for rugs.</li>
+<li><strong>Losing the first stitch.</strong> Work in a spiral with a stitch marker in the first stitch, or join each round with a slip stitch — but be consistent, because mixing methods shifts the counts.</li>
+<li><strong>Counting the turning chain inconsistently.</strong> If your pattern counts a chain-3 as the first double crochet, every count in this chart still holds; just make sure the chain is counted the same way in every round.</li>
+<li><strong>Trusting the diameter estimate over the tape measure.</strong> The estimate comes from your row gauge; your actual tension in the round can differ from flat swatch tension. Measure the real circle every few rounds.</li>
+</ul>
+<h2>Frequently asked questions</h2>
+<details><summary>How many stitches do I increase in a flat crochet circle?</summary><p>The same number every round: 6 for single crochet, 8 for half double, 12 for double and 16 for treble (US terms). Start with that many in a magic ring and add that many each round.</p></details>
+<details><summary>How many rounds for the size I want?</summary><p>Rounds = (diameter ÷ 2) × your rows per inch. An 8-inch circle at 5 rows per inch (single crochet) needs 20 rounds; at 2.5 rows per inch (double crochet) it needs 10. Diameter mode above does this from your swatch.</p></details>
+<details><summary>Why is my circle turning into a hexagon?</summary><p>The increases are stacking in the same six places. Stagger them — start alternate rounds part-way through a repeat, as this calculator writes them — and the corners disappear.</p></details>
+<details><summary>Can I use this for an amigurumi ball or hat crown?</summary><p>Yes for the increasing part: a ball is a flat circle, some even rounds, then the same rounds in reverse as decreases; a hat crown increases like a circle until it reaches head circumference, then works even. The counts here are the increase half of both.</p></details>
+<details><summary>UK terms: what changes?</summary><p>UK double crochet is US single crochet, UK half treble is US half double, UK treble is US double. The increase numbers follow the stitch height, so use the row for your stitch's height, whatever your pattern calls it.</p></details>
+<h2>Sources &amp; notes</h2>
+<p>Stitch terminology and standard gauge practice follow the <a href="https://www.craftyarncouncil.com/standards" rel="noopener">Craft Yarn Council standards</a>, in our own words. The increase numbers are the long-standing craft convention that matches the circle geometry for typical tension; your own stitch shape is the final authority, which is why the ruffle/curl adjustments above are part of the method.</p>
+<h2>Related calculators</h2><div class="grid">
+<a class="card" href="/blanket-size-calculator/"><div class="icon"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="10" width="34" height="28" rx="3" fill="#f2c6a0"/><path d="M7 19h34M7 28h34M16 10v28M25 10v28M34 10v28" stroke="#8a2c4e" stroke-width="2.2"/></svg></div><h3>Blanket size calculator</h3><p>Starting chain and rows from size and gauge, rounded to your pattern repeat.</p><p class="go">Calculate blanket size →</p></a>
+<a class="card" href="/gauge-calculator/"><div class="icon"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="14" width="36" height="20" rx="3" fill="#fbe9ee" stroke="#8a2c4e" stroke-width="2.4"/><path d="M13 14v8M20 14v11M27 14v8M34 14v11M41 14v8" stroke="#8a2c4e" stroke-width="2.4"/></svg></div><h3>Gauge calculator</h3><p>Your gauge vs the pattern's: resized size, adjusted counts, hook direction.</p><p class="go">Calculate gauge →</p></a>
+<a class="card" href="/yarn-calculator/"><div class="icon"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><circle cx="22" cy="26" r="16" fill="#c04b6d"/><path d="M8 20c9-5 19-5 28 0M7 29c10-6 20-6 30 0M12 38c7-4 14-4 20 0M16 12c-3 9-3 19 1 28M27 11c-2 10-1 20 3 29" stroke="#fdf0f3" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></div><h3>Yarn calculator</h3><p>Exact yarn from a weighed swatch, skeins to buy in one dye lot, expected leftover.</p><p class="go">Calculate yarn →</p></a>
+</div><p>See <a href="/">all crochet calculators</a> on the homepage.</p>
+<p class="updated">Last updated 31 December 2026 · <a href="/about/">About DevTech Labs</a></p>
+<section><h2>Reference</h2><p>For standard gauge ranges by yarn weight and hook sizes, see the <a href="https://www.craftyarncouncil.com/standards" rel="noopener">Craft Yarn Council standards</a>.</p></section>
+</div></main>
+<script src="/assets/shared.js" defer></script>
+<script src="/assets/circle.js" defer></script>
+<footer class="site"><div class="wrap">
+<div class="footgrid">
+<div><h3>Crochet Calculators</h3><p>Free swatch-first calculators for blanket size, yarn quantity, gauge and flat circles — exact numbers and buy numbers side by side, with a project plan you can copy or print.</p><p class="small">Built by DevTech Labs (Muhammad Hamza).</p></div>
+<div><h3>Calculators</h3><ul><li><a href="/blanket-size-calculator/">Blanket size calculator</a></li><li><a href="/yarn-calculator/">Yarn calculator</a></li><li><a href="/gauge-calculator/">Gauge calculator</a></li><li><a href="/circle-increase-calculator/">Circle increase calculator</a></li></ul></div>
+<div><h3>Site</h3><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy-policy/">Privacy policy</a></li><li><a href="/cookie-policy/">Cookie policy</a></li><li><a href="/terms/">Terms &amp; disclaimer</a></li></ul></div>
+</div>
+<p class="small">Estimates only: your swatch, your tension and your yarn label always win over any calculator. Buy yarn in one dye lot. Last updated 31 December 2026.</p>
+<p class="small">© 2026 DevTech Labs · Muhammad Hamza</p>
+</div></footer>
+<script src="/assets/i18n.js" defer></script>
+</body>
+</html>
