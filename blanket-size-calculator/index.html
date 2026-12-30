@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crochet Blanket Size Calculator — Chain & Rows</title>
+<meta name="description" content="Pick baby, throw, twin, queen or custom size, enter your swatch gauge and stitch, get the starting chain, rows and finished-size check. Inches or cm.">
+<link rel="canonical" href="https://crochet.devtechlabs.xyz/blanket-size-calculator/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#6d213c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Crochet Calculators by DevTech Labs">
+<meta property="og:title" content="Crochet Blanket Size Calculator — Chain & Rows">
+<meta property="og:description" content="Pick baby, throw, twin, queen or custom size, enter your swatch gauge and stitch, get the starting chain, rows and finished-size check. Inches or cm.">
+<meta property="og:url" content="https://crochet.devtechlabs.xyz/blanket-size-calculator/">
+<meta property="og:image" content="https://crochet.devtechlabs.xyz/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://crochet.devtechlabs.xyz/og.png">
+<meta name="twitter:title" content="Crochet Blanket Size Calculator — Chain & Rows">
+<meta name="twitter:description" content="Pick baby, throw, twin, queen or custom size, enter your swatch gauge and stitch, get the starting chain, rows and finished-size check. Inches or cm.">
+<link rel="stylesheet" href="/assets/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://crochet.devtechlabs.xyz/"}, {"@type": "ListItem", "position": 2, "name": "Blanket Size Calculator", "item": "https://crochet.devtechlabs.xyz/blanket-size-calculator/"}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="brand" href="/"><img class="logo-mark" src="/logo.svg" width="38" height="38" alt="" aria-hidden="true"><span>Crochet Calculators<small>by DevTech Labs</small></span></a>
+<nav aria-label="Main"><a href="/blanket-size-calculator/" aria-current="page">Blanket</a><a href="/yarn-calculator/">Yarn</a><a href="/gauge-calculator/">Gauge</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="/">Home</a> › Blanket size calculator</p>
+<h1>Crochet blanket size calculator: how many chains?</h1>
+<div class="tip"><p><strong>Quick answer:</strong> a 50 × 60 inch throw at a gauge of 14 double-crochet stitches and 7 rows per 4 inches needs <strong>175 stitches per row</strong>, so you <strong>chain 178</strong> to start (175 + a 3-chain turning chain) and work <strong>105 rows</strong>. Your number will differ with your gauge — enter your swatch below and the calculator does the same maths for your yarn, your stitch and your pattern repeat.</p></div>
+<p class="lede">Choose a standard size or your own, tell it the gauge from your swatch, and get a starting chain that fits your pattern repeat, a row count, and an honest finished-size check before you commit to row one.</p>
+<section class="calc" aria-label="Blanket size calculator">
+<h2>Calculate your blanket</h2>
+<fieldset><legend>Units</legend><div class="seg">
+<label><input type="radio" name="units" value="in" checked><span>Inches</span></label>
+<label><input type="radio" name="units" value="cm"><span>Centimetres</span></label>
+</div></fieldset>
+<div class="fields">
+<div class="field"><label for="preset">Blanket size<span class="hint">Presets fill in the width and length; edit them freely after</span></label>
+<select id="preset">
+<option value="baby">Baby — 30 × 36 in</option>
+<option value="throw" selected>Throw — 50 × 60 in</option>
+<option value="twin">Twin — 66 × 90 in</option>
+<option value="queen">Queen — 90 × 100 in</option>
+<option value="custom">Custom</option>
+</select></div>
+<div class="field"><label for="width">Blanket width (<span data-unit>inches</span>)</label><input id="width" type="number" inputmode="decimal" min="0" step="0.5" value="50"></div>
+<div class="field"><label for="length">Blanket length (<span data-unit>inches</span>)</label><input id="length" type="number" inputmode="decimal" min="0" step="0.5" value="60"></div>
+</div>
+<fieldset style="margin-top:18px"><legend>Your gauge (from your swatch)</legend>
+<div class="fields compact">
+<div class="field"><label for="gauge-sts">Your gauge — stitches<span class="hint">Stitches per <span data-gauge-basis>4 inches</span>, measured in the middle of a swatch at least 6 inches wide</span></label><input id="gauge-sts" type="number" inputmode="decimal" min="0" step="0.5" value="14"></div>
+<div class="field"><label for="gauge-rows">Your gauge — rows<span class="hint">Rows per <span data-gauge-basis>4 inches</span> in the same swatch</span></label><input id="gauge-rows" type="number" inputmode="decimal" min="0" step="0.5" value="7"></div>
+<div class="field"><label for="stitch">Stitch<span class="hint">Sets the turning chain: sc +1, hdc +2, dc +3, tr +4</span></label>
+<select id="stitch">
+<option value="sc">Single crochet (sc)</option>
+<option value="hdc">Half double crochet (hdc)</option>
+<option value="dc" selected>Double crochet (dc)</option>
+<option value="tr">Treble crochet (tr)</option>
+</select></div>
+</div></fieldset>
+<fieldset><legend>Pattern repeat (if your stitch pattern has one)</legend>
+<div class="fields compact">
+<div class="field"><label for="multiple">Pattern multiple<span class="hint">“Multiple of 6” → enter 6. Plain stitch → 1</span></label><input id="multiple" type="number" inputmode="numeric" min="1" step="1" value="1"></div>
+<div class="field"><label for="extra">Plus extra stitches<span class="hint">“Multiple of 6 + 2” → enter 2. None → 0</span></label><input id="extra" type="number" inputmode="numeric" min="0" step="1" value="0"></div>
+<div class="field"><label for="rounding">Rounding<span class="hint">Nearest repeat is closest to target; round up if smaller is not acceptable</span></label>
+<select id="rounding"><option value="nearest" selected>Nearest repeat</option><option value="up">Round up (never smaller)</option></select></div>
+</div></fieldset>
+<div class="results" aria-live="polite">
+<p class="small" style="margin:0">Start with</p>
+<p class="big" id="r-chain">Chain 178 to start</p>
+<p id="r-sub" style="margin:.2em 0"></p>
+<div class="result-grid">
+<div class="stat"><b id="r-sts">175</b><span>Stitches per row</span></div>
+<div class="stat"><b id="r-rows">105</b><span>Rows to work</span></div>
+<div class="stat"><b id="r-finished">50.0 in (127 cm) × 60.0 in (152 cm)</b><span>Finished size at your gauge</span></div>
+</div>
+<p id="r-check" class="small"></p>
+</div>
+<div class="shop"><h3>Your project plan</h3>
+<p class="small">Copy it into your notes app, or print just the plan and tuck it into your project bag. Your inputs also save automatically on this device (localStorage only — see the <a href="/cookie-policy/">cookie policy</a>), so the project is still here when you come back.</p>
+<p class="small" id="saved-note"></p>
+<pre id="project-plan" aria-live="polite"></pre>
+<div class="btnrow"><button class="btn" id="copy-plan" type="button">Copy project plan</button><button class="btn secondary" id="print-plan" type="button">Print project plan</button><button class="btn secondary" id="clear-saved" type="button">Clear saved project</button></div></div>
+</section>
+<h2>How to use this calculator</h2>
+<ol class="steps">
+<li><strong>Pick a size.</strong> Baby (30 × 36 in), throw (50 × 60), twin (66 × 90) and queen (90 × 100) are common starting points — the table below has more, and every preset can be edited. Decide whether your target includes a border; if it does, subtract the border width from both dimensions first, or accept a slightly larger blanket.</li>
+<li><strong>Swatch honestly.</strong> Crochet a square at least 6 inches across in your blanket stitch, wash and block it the way the finished blanket will be treated, then count stitches and rows across the middle 4 inches (or 10 cm). Edge stitches lie; the middle tells the truth.</li>
+<li><strong>Enter the pattern repeat if you have one.</strong> A shell, ripple or chevron pattern usually states “multiple of X + Y”. The calculator rounds your stitch count to the nearest valid repeat (or always up, if you prefer) and shows the finished width that rounding produces.</li>
+<li><strong>Chain the number shown.</strong> It already includes the turning chain for your stitch. Here the turning chain does <em>not</em> count as a stitch: work your first stitch into the chain after the skipped turning chains (for dc, into the 4th chain from the hook) and you land exactly on the stitch count. If your pattern counts the turning chain as a stitch, chain one fewer and count carefully on row 1.</li>
+<li><strong>Check after 4–5 rows.</strong> Lay the work flat and measure the width. If it is already off by more than about an inch, your working gauge differs from your swatch — frogging five rows is annoying, frogging fifty is heartbreaking. Then run the <a href="/yarn-calculator/">yarn calculator</a> before you buy.</li>
+</ol>
+<h2>The formula</h2>
+<div class="formula">Stitches per row = width × (gauge stitches ÷ 4), rounded to your pattern repeat (multiple × n + extra)<br>Starting chain = stitches + turning chain (sc 1 · hdc 2 · dc 3 · tr 4)<br>Rows = length × (gauge rows ÷ 4), rounded &nbsp;·&nbsp; Finished width = stitches ÷ (gauge stitches ÷ 4)</div>
+<p>Two things hide inside that simple maths. First, <strong>gauge is a rate</strong>: 14 stitches per 4 inches means 3.5 stitches per inch, so every inch of width costs 3.5 stitches. Second, <strong>stitches come in whole numbers and repeats come in chunks</strong> — you cannot crochet 175.4 stitches, and a multiple-of-6 pattern cannot use 175 at all. That is why the finished-size check exists: it shows the size your rounded count actually produces, so a repeat that quietly adds two inches is visible before you start, not after.</p>
+<h2>Worked examples</h2>
+<h3>Example 1 — 50 × 60 inch throw, double crochet, gauge 14 sts × 7 rows</h3>
+<p>Stitches = 50 × (14 ÷ 4) = 50 × 3.5 = <strong>175 stitches</strong>. Chain = 175 + 3 = <strong>178</strong>. Rows = 60 × (7 ÷ 4) = <strong>105 rows</strong>. Finished size checks out at exactly 50 × 60 inches. This is the calculator's default — try it above.</p>
+<h3>Example 2 — 30 × 36 inch baby blanket, single crochet, gauge 16 sts × 18 rows</h3>
+<p>Stitches = 30 × (16 ÷ 4) = 30 × 4 = <strong>120 stitches</strong>. Chain = 120 + 1 = <strong>121</strong> (single crochet turning chain). Rows = 36 × (18 ÷ 4) = 36 × 4.5 = <strong>162 rows</strong>. Notice how single crochet needs far more rows for the same length — short stitches are slow stitches, which is worth knowing before promising a baby blanket by Friday.</p>
+<h3>Example 3 — same throw, but a shell pattern: multiple of 6 + 2</h3>
+<p>The raw count is still 175, but 175 is not of the form 6n + 2. Solving (175 − 2) ÷ 6 = 28.8, so 29 repeats gives 29 × 6 + 2 = <strong>176 stitches</strong>, chain 176 + 3 = <strong>179</strong>. At 3.5 stitches per inch that finishes <strong>50.3 inches</strong> wide — a third of an inch over target, easily absorbed by a border. With row gauge 8 per 4 inches, rows = 60 × 2 = <strong>120</strong>. Set multiple 6, extra 2 above to check it.</p>
+<h2>Standard blanket sizes</h2>
+<p>Commonly used finished sizes, in our own summary — “standard” varies by source and by bed, so treat these as starting points and measure the actual bed or sofa if fit matters. Add a border on top of these figures unless you subtract it first.</p>
+<div class="tablewrap"><table><thead><tr><th>Blanket</th><th class="num">Width</th><th class="num">Length</th><th>Typical use</th></tr></thead><tbody>
+<tr><td>Lovey / security</td><td class="num">12 in · 30 cm</td><td class="num">12 in · 30 cm</td><td>Small comfort square for a baby to hold</td></tr>
+<tr><td>Baby</td><td class="num">30 in · 76 cm</td><td class="num">36 in · 91 cm</td><td>Stroller, car seat and tummy time</td></tr>
+<tr><td>Lapghan</td><td class="num">36 in · 91 cm</td><td class="num">48 in · 122 cm</td><td>Across the lap in a chair or wheelchair</td></tr>
+<tr><td>Throw</td><td class="num">50 in · 127 cm</td><td class="num">60 in · 152 cm</td><td>Sofa throw for one or two people</td></tr>
+<tr><td>Twin</td><td class="num">66 in · 168 cm</td><td class="num">90 in · 229 cm</td><td>Single bed with side drape</td></tr>
+<tr><td>Full / double</td><td class="num">80 in · 203 cm</td><td class="num">90 in · 229 cm</td><td>Double bed with side drape</td></tr>
+<tr><td>Queen</td><td class="num">90 in · 229 cm</td><td class="num">100 in · 254 cm</td><td>Queen bed with side drape</td></tr>
+<tr><td>King</td><td class="num">108 in · 274 cm</td><td class="num">100 in · 254 cm</td><td>King bed; a serious yarn commitment</td></tr>
+</tbody></table></div>
+<p class="small">Bed sizes differ between countries; a “twin” blanket for a UK single bed or a “queen” for a European bed may need adjusting. The custom fields accept any width and length.</p>
+<h2>Common mistakes</h2>
+<ul class="tight">
+<li><strong>Chaining from someone else's number.</strong> “Chain 150 for a throw” only works at that person's gauge, yarn and stitch. At a tighter gauge your throw becomes a lapghan; at a looser one, a bedspread. Your swatch is the only honest source.</li>
+<li><strong>Counting the turning chain inconsistently.</strong> Decide on row 1 whether it counts as a stitch, mark the first and last stitch, and count at the end of the first few rows. Most “my blanket is growing a trapezoid” stories start here.</li>
+<li><strong>Ignoring the pattern repeat.</strong> A stitch count that is one stitch off a multiple will break the pattern at the end of every row. Round to a valid repeat first, then check the finished width.</li>
+<li><strong>Measuring gauge at the swatch edge.</strong> Edge stitches are looser and the first row is rarely representative. Count in the middle, over a full 4 inches, after blocking.</li>
+<li><strong>Forgetting the border.</strong> A 2-inch border adds 4 inches to both dimensions. Either subtract it from the target or welcome the bigger blanket — but choose on purpose.</li>
+<li><strong>Trusting row gauge for length.</strong> Row gauge is the first thing to drift as you relax into a project. The row count is a plan; the tape measure every 20 rows is the truth. Length is also the easy dimension to fix — just work more or fewer rows.</li>
+</ul>
+<h2>Frequently asked questions</h2>
+<details><summary>How many chains for a baby blanket?</summary><p>For a 30-inch-wide baby blanket: at 16 single-crochet stitches per 4 inches, chain 121 (120 stitches + 1). At 14 double-crochet stitches per 4 inches, 30 × 3.5 = 105 stitches, so chain 108. Your gauge decides — enter it above.</p></details>
+<details><summary>Does the turning chain count as a stitch?</summary><p>Both conventions exist. This calculator does not count it: chain = stitches + turning chain, and you work the first real stitch after the skipped chains. If your pattern counts the turning chain as the first stitch, chain one fewer than shown and treat that chain as stitch one — the stitch count per row stays the same.</p></details>
+<details><summary>How do I crochet a blanket in centimetres?</summary><p>Switch Units to Centimetres. Width, length and gauge (per 10 cm) all convert, and the finished-size check shows both systems. Note that 4 inches is 10.16 cm, not exactly 10 — the calculator converts gauge properly instead of pretending they are equal.</p></details>
+<details><summary>My stitch pattern says “multiple of 8 + 1”. What do I enter?</summary><p>Pattern multiple 8, plus extra stitches 1. The calculator rounds your count to the nearest number of that form and reports how many repeats that is and the finished width it produces.</p></details>
+<details><summary>Why is my finished width not exactly the target?</summary><p>Because stitches and repeats are whole numbers. A multiple-of-6 pattern at 3.5 stitches per inch can only change width in steps of about 1.7 inches. The check line shows the difference so you can adjust with a border, a different repeat count, or a small gauge change.</p></details>
+<details><summary>How much yarn will this blanket need?</summary><p>Weigh your swatch and use the <a href="/yarn-calculator/">yarn calculator</a> with the same width and length. It gives exact yards/grams and whole skeins to buy in one dye lot.</p></details>
+<h2>Sources &amp; notes</h2>
+<p>Blanket dimensions are widely used craft conventions summarised in our own words; bed and mattress sizes vary by country, so measure the real bed when fit matters. Yarn weight categories, standard gauge ranges and hook sizes follow the <a href="https://www.craftyarncouncil.com/standards" rel="noopener">Craft Yarn Council standards</a>. This calculator plans stitch and row counts from your swatch — it cannot know your tension drift, blocking stretch or border, which is why the finished-size check and the measure-after-five-rows step exist.</p>
+<h2>Related calculators</h2><div class="grid">
+<a class="card" href="/yarn-calculator/"><div class="icon"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><circle cx="22" cy="26" r="16" fill="#c04b6d"/><path d="M8 20c9-5 19-5 28 0M7 29c10-6 20-6 30 0M12 38c7-4 14-4 20 0M16 12c-3 9-3 19 1 28M27 11c-2 10-1 20 3 29" stroke="#fdf0f3" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></div><h3>Yarn calculator</h3><p>Exact yarn from a weighed swatch, skeins to buy in one dye lot, expected leftover.</p><p class="go">Calculate yarn →</p></a>
+<a class="card" href="/gauge-calculator/"><div class="icon"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="14" width="36" height="20" rx="3" fill="#fbe9ee" stroke="#8a2c4e" stroke-width="2.4"/><path d="M13 14v8M20 14v11M27 14v8M34 14v11M41 14v8" stroke="#8a2c4e" stroke-width="2.4"/></svg></div><h3>Gauge calculator</h3><p>Following a pattern instead? See how your gauge resizes it and which hook direction fixes it.</p><p class="go">Calculate gauge →</p></a>
+</div><p>See <a href="/">all crochet calculators</a> on the homepage.</p>
+<p class="updated">Last updated 30 December 2026 · <a href="/about/">About DevTech Labs</a></p>
+<section><h2>Reference</h2><p>For standard yarn weights, gauge ranges and hook sizes, see the <a href="https://www.craftyarncouncil.com/standards" rel="noopener">Craft Yarn Council standards</a>.</p></section>
+</div></main>
+<script src="/assets/shared.js" defer></script>
+<script src="/assets/blanket.js" defer></script>
+<footer class="site"><div class="wrap">
+<div class="footgrid">
+<div><h3>Crochet Calculators</h3><p>Free swatch-first calculators for blanket size, yarn quantity and gauge — exact numbers and buy numbers side by side, with a project plan you can copy or print.</p><p class="small">Built by DevTech Labs (Muhammad Hamza).</p></div>
+<div><h3>Calculators</h3><ul><li><a href="/blanket-size-calculator/">Blanket size calculator</a></li><li><a href="/yarn-calculator/">Yarn calculator</a></li><li><a href="/gauge-calculator/">Gauge calculator</a></li></ul></div>
+<div><h3>Site</h3><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy-policy/">Privacy policy</a></li><li><a href="/cookie-policy/">Cookie policy</a></li><li><a href="/terms/">Terms &amp; disclaimer</a></li></ul></div>
+</div>
+<p class="small">Estimates only: your swatch, your tension and your yarn label always win over any calculator. Buy yarn in one dye lot. Last updated 30 December 2026.</p>
+<p class="small">© 2026 DevTech Labs · Muhammad Hamza</p>
+</div></footer>
+<script src="/assets/i18n.js" defer></script>
+</body>
+</html>

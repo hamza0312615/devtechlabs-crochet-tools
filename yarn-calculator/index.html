@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yarn Calculator — How Much Yarn Do I Need?</title>
+<meta name="description" content="Weigh a swatch to get exact yarn in yards and grams, skeins to buy in one dye lot and expected leftover. Rough no-swatch estimate clearly labelled.">
+<link rel="canonical" href="https://crochet.devtechlabs.xyz/yarn-calculator/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#6d213c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Crochet Calculators by DevTech Labs">
+<meta property="og:title" content="Yarn Calculator — How Much Yarn Do I Need?">
+<meta property="og:description" content="Weigh a swatch to get exact yarn in yards and grams, skeins to buy in one dye lot and expected leftover. Rough no-swatch estimate clearly labelled.">
+<meta property="og:url" content="https://crochet.devtechlabs.xyz/yarn-calculator/">
+<meta property="og:image" content="https://crochet.devtechlabs.xyz/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://crochet.devtechlabs.xyz/og.png">
+<meta name="twitter:title" content="Yarn Calculator — How Much Yarn Do I Need?">
+<meta name="twitter:description" content="Weigh a swatch to get exact yarn in yards and grams, skeins to buy in one dye lot and expected leftover. Rough no-swatch estimate clearly labelled.">
+<link rel="stylesheet" href="/assets/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://crochet.devtechlabs.xyz/"}, {"@type": "ListItem", "position": 2, "name": "Yarn Calculator", "item": "https://crochet.devtechlabs.xyz/yarn-calculator/"}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="brand" href="/"><img class="logo-mark" src="/logo.svg" width="38" height="38" alt="" aria-hidden="true"><span>Crochet Calculators<small>by DevTech Labs</small></span></a>
+<nav aria-label="Main"><a href="/blanket-size-calculator/">Blanket</a><a href="/yarn-calculator/" aria-current="page">Yarn</a><a href="/gauge-calculator/">Gauge</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="/">Home</a> › Yarn calculator</p>
+<h1>Yarn calculator: how much yarn do you need?</h1>
+<div class="tip"><p><strong>Quick answer:</strong> weigh a swatch. A 4 × 4 inch swatch weighing 8 g, scaled to a 50 × 60 inch blanket (187.5× the area), means an <strong>exact need of 1,500 g</strong> — about 3,000 yards from 200 yd / 100 g skeins. Add 10% for tails, joins and a border and you should <strong>buy 17 skeins, all in the same dye lot</strong>, with roughly 100 yards left over. No swatch? The rough-estimate mode exists, and it is labelled rough because it is.</p></div>
+<p class="lede">Exact yarn and buy yarn are different numbers, and confusing them is how blankets end two rows short in a discontinued shade. This calculator shows both, plus the leftover, from your swatch and your skein label.</p>
+<section class="calc" aria-label="Yarn calculator">
+<h2>Calculate your yarn</h2>
+<fieldset><legend>Units</legend><div class="seg">
+<label><input type="radio" name="units" value="in" checked><span>Inches</span></label>
+<label><input type="radio" name="units" value="cm"><span>Centimetres</span></label>
+</div></fieldset>
+<div class="fields compact">
+<div class="field"><label for="proj-width">Project width (<span data-unit>inches</span>)</label><input id="proj-width" type="number" inputmode="decimal" min="0" step="0.5" value="50"></div>
+<div class="field"><label for="proj-length">Project length (<span data-unit>inches</span>)</label><input id="proj-length" type="number" inputmode="decimal" min="0" step="0.5" value="60"></div>
+</div>
+<fieldset style="margin-top:18px"><legend>How will you estimate yarn?</legend><div class="seg">
+<label><input type="radio" name="method" value="swatch" checked><span>From a weighed swatch (best)</span></label>
+<label><input type="radio" name="method" value="estimate"><span>Rough estimate, no swatch</span></label>
+</div></fieldset>
+<div id="swatch-fields">
+<div class="fields compact">
+<div class="field"><label for="swatch-width">Swatch width (<span data-unit>inches</span>)<span class="hint">Measure the swatch you actually weighed, tails trimmed</span></label><input id="swatch-width" type="number" inputmode="decimal" min="0" step="0.5" value="4"></div>
+<div class="field"><label for="swatch-height">Swatch height (<span data-unit>inches</span>)</label><input id="swatch-height" type="number" inputmode="decimal" min="0" step="0.5" value="4"></div>
+<div class="field"><label for="swatch-grams">Swatch weight (grams)<span class="hint">Kitchen scale, 1 g resolution is plenty</span></label><input id="swatch-grams" type="number" inputmode="decimal" min="0" step="0.5" value="8"></div>
+</div></div>
+<div id="estimate-fields" hidden>
+<div class="fields compact">
+<div class="field"><label for="yd-per-sqin">Yards per square inch<span class="hint">Rough starting guesses only: open lace/fingering ≈ 0.15–0.25 · DK double crochet ≈ 0.3 · worsted double crochet ≈ 0.4 · worsted single crochet ≈ 0.55 · bulky ≈ 0.6. Your stitch and tension can move this a lot — swatch before buying for anything big.</span></label><input id="yd-per-sqin" type="number" inputmode="decimal" min="0" step="0.05" value="0.4"></div>
+</div></div>
+<fieldset style="margin-top:18px"><legend>Your skein label</legend>
+<div class="fields compact">
+<div class="field"><label for="skein-length">Skein length<span class="hint">From the ball band, e.g. 200</span></label><input id="skein-length" type="number" inputmode="decimal" min="0" step="1" value="200"></div>
+<div class="field"><label for="skein-unit">Skein length unit</label>
+<select id="skein-unit"><option value="yd" selected>Yards</option><option value="m">Metres</option></select></div>
+<div class="field"><label for="skein-grams">Skein weight (grams)<span class="hint">From the ball band, e.g. 100</span></label><input id="skein-grams" type="number" inputmode="decimal" min="0" step="1" value="100"></div>
+<div class="field"><label for="extra-pct">Extra allowance (%)<span class="hint">10% covers tails, joins, swatching and a modest border; 15% for colourwork or a wide border</span></label><input id="extra-pct" type="number" inputmode="decimal" min="0" step="1" value="10"></div>
+</div></fieldset>
+<div class="results" aria-live="polite">
+<p class="small" style="margin:0">Buy</p>
+<p class="big" id="r-buy">Buy 17 skeins — all one dye lot</p>
+<p id="r-sub" style="margin:.2em 0"></p>
+<div class="result-grid">
+<div class="stat"><b id="r-exact">3,000 yd (2,743 m)</b><span>Exact need, no allowance</span></div>
+<div class="stat"><b id="r-exact-g">1,500 g</b><span>Exact need by weight</span></div>
+<div class="stat"><b id="r-need">3,300 yd (3,018 m) · 1,650 g</b><span>Need with allowance</span></div>
+<div class="stat"><b id="r-leftover">100 yd (91 m) · 50 g</b><span>Expected leftover</span></div>
+</div>
+<p class="small"><strong>Dye-lot warning:</strong> check the lot number on every label before you pay. The same colour name in a different lot can dry visibly different, and the difference shows most in flat, plain areas — exactly what a blanket is. If the shop cannot supply the full amount in one lot, order it, change colour, or plan stripes that hide the join. Do not discover it at the border.</p>
+</div>
+<div class="shop"><h3>Your project plan</h3>
+<p class="small">Copy it into your notes app, or print just the plan and tuck it into your project bag. Your inputs also save automatically on this device (localStorage only — see the <a href="/cookie-policy/">cookie policy</a>), so the project is still here when you come back.</p>
+<p class="small" id="saved-note"></p>
+<pre id="project-plan" aria-live="polite"></pre>
+<div class="btnrow"><button class="btn" id="copy-plan" type="button">Copy project plan</button><button class="btn secondary" id="print-plan" type="button">Print project plan</button><button class="btn secondary" id="clear-saved" type="button">Clear saved project</button></div></div>
+</section>
+<h2>How to use this calculator</h2>
+<ol class="steps">
+<li><strong>Swatch in the project stitch</strong>, at least 4 × 4 inches, with the project yarn and hook. A different stitch eats yarn at a different rate — single crochet is hungrier than double crochet, and cables and bobbles are hungriest of all.</li>
+<li><strong>Weigh it.</strong> Trim the tails, put the swatch on a kitchen scale, and enter its width, height and grams. This one measurement replaces every generic yardage chart: it already contains your tension, your stitch and your yarn.</li>
+<li><strong>Enter the project size and the skein label</strong> — length and grams exactly as printed on the ball band. The label ratio converts between weight and yardage for your specific yarn, which is why both numbers are asked for.</li>
+<li><strong>Keep the allowance honest.</strong> The exact figure assumes every gram lands in the blanket. Real projects spend yarn on tails, joins, the swatch itself, a border and the occasional frogged row. Ten percent is a sane default; colourwork, a wide border or a stitch you have never worked before argues for 15%.</li>
+<li><strong>Buy the rounded-up number, in one dye lot,</strong> and keep the receipt. An unopened extra skein can often go back; a missing skein in a sold-out lot cannot be conjured. Copy or print the plan so the lot number check happens in the shop, not at home.</li>
+</ol>
+<h2>The formula</h2>
+<div class="formula">Exact grams = swatch grams × (project area ÷ swatch area)<br>Exact yards = exact grams × (skein yards ÷ skein grams) &nbsp;·&nbsp; Need = exact × (1 + extra %)<br>Buy skeins = need ÷ skein size, rounded UP &nbsp;·&nbsp; Leftover = buy × skein size − need</div>
+<p>The swatch method is just area scaling: if a known patch of fabric weighs 8 g, a patch 187.5 times larger in the same stitch weighs 187.5 times as much. It fails only when the blanket is not uniform — a big border in a different stitch, colourwork sections, or appliqué should be estimated as separate areas and added. The no-swatch mode replaces your measurement with a yards-per-square-inch guess; treat its answer as a shopping shortlist, not a promise, and swatch before committing to a large purchase.</p>
+<h2>Worked examples</h2>
+<h3>Example 1 — 50 × 60 inch throw from a weighed swatch</h3>
+<p>Swatch 4 × 4 in = 16 sq in weighing 8 g. Project area 50 × 60 = 3,000 sq in. Ratio = 3,000 ÷ 16 = <strong>187.5</strong>. Exact need = 187.5 × 8 = <strong>1,500 g</strong>. Skeins are 200 yd / 100 g, so exact yardage = 1,500 × (200 ÷ 100) = <strong>3,000 yd</strong>. With 10% extra: 1,650 g / 3,300 yd. Buy = 3,300 ÷ 200 = 16.5, rounded up to <strong>17 skeins</strong>, leaving about 100 yd / 50 g beyond the allowance. This is the calculator's default.</p>
+<h3>Example 2 — 36 × 48 inch lapghan, no swatch (rough estimate)</h3>
+<p>Area = 36 × 48 = 1,728 sq in. At a rough 0.35 yd per sq in, exact ≈ 1,728 × 0.35 = <strong>605 yd</strong>. With 10% extra ≈ 665 yd. From 250 yd skeins: 665 ÷ 250 = 2.66, so <strong>buy 3 skeins</strong>, roughly 85 yd spare. Because the rate is a guess, that spare could vanish if your stitch is denser than assumed — which is the entire argument for the swatch.</p>
+<h3>Example 3 — 40 × 50 inch blanket, denser swatch</h3>
+<p>Swatch 5 × 5 in = 25 sq in weighing 10 g. Project area 2,000 sq in, ratio 80. Exact = 80 × 10 = <strong>800 g</strong>; skeins 180 yd / 100 g give exact yardage 800 × 1.8 = <strong>1,440 yd</strong>. With 5% extra: 840 g / 1,512 yd. Buy = 1,512 ÷ 180 = 8.4 → <strong>9 skeins</strong>, about 108 yd / 60 g left over.</p>
+<h2>Yarn weights at a glance</h2>
+<p>The standard weight categories used on ball bands, summarised in our own words. Hook ranges are the usual starting points for each weight — your swatch, not the table, decides the hook you actually use. Heavier yarn covers area faster but each skein holds fewer yards, which is why blanket quantities surprise people at both ends of the table.</p>
+<div class="tablewrap"><table><thead><tr><th>Weight</th><th>Name</th><th class="num">Typical hook</th><th>Common uses</th></tr></thead><tbody>
+<tr><td>0</td><td>Lace</td><td class="num">1.5–2.25 mm</td><td>Shawls, doilies, fine lacework</td></tr>
+<tr><td>1</td><td>Super fine (fingering)</td><td class="num">2.25–3.5 mm</td><td>Socks, lightweight garments, baby items</td></tr>
+<tr><td>2</td><td>Fine (sport)</td><td class="num">3.5–4.5 mm</td><td>Baby blankets, light sweaters</td></tr>
+<tr><td>3</td><td>Light (DK)</td><td class="num">4.5–5.5 mm</td><td>Garments, baby and lap blankets</td></tr>
+<tr><td>4</td><td>Medium (worsted / aran)</td><td class="num">5.5–6.5 mm</td><td>The classic blanket and sweater yarn</td></tr>
+<tr><td>5</td><td>Bulky</td><td class="num">6.5–9 mm</td><td>Fast throws, hats, chunky scarves</td></tr>
+<tr><td>6</td><td>Super bulky</td><td class="num">9–15 mm</td><td>Quick blankets, oversized knits and crochet</td></tr>
+<tr><td>7</td><td>Jumbo</td><td class="num">15 mm and up</td><td>Arm crochet, statement throws, rugs</td></tr>
+</tbody></table></div>
+<p class="small">Categories and hook ranges follow the industry standard published by the Craft Yarn Council; individual yarns vary, and the ball band's own gauge suggestion is the starting point for your swatch.</p>
+<h2>Common mistakes</h2>
+<ul class="tight">
+<li><strong>Buying the exact figure.</strong> Exact means zero tails, zero joins, zero border and zero mistakes. The allowance is not padding for the shop's benefit; it is the difference between finishing and frogging the border to steal yarn.</li>
+<li><strong>Splitting dye lots.</strong> Same colour name, different lot, visible stripe across the blanket. Check every label, every time — including online orders, where “same lot” sometimes needs asking for in the order notes.</li>
+<li><strong>Swatching in the wrong stitch.</strong> A double-crochet swatch cannot price a single-crochet or cable blanket. Yarn hunger is a property of the stitch pattern as much as the yarn.</li>
+<li><strong>Trusting a generic yardage chart over your swatch.</strong> Charts assume average tension in a typical stitch. Your weighed swatch already includes your real tension — when the two disagree, believe the scale.</li>
+<li><strong>Forgetting the border and colourwork.</strong> A wide border is real area. Either include it in the project dimensions or raise the allowance; stripes and colourwork add tails and carried yarn on top.</li>
+<li><strong>Substituting yarn by weight category alone.</strong> Two worsted yarns can differ by 30% in yards per 100 g. When substituting, match yardage first, then swatch — the label ratio in this calculator shows why grams alone mislead.</li>
+</ul>
+<h2>Frequently asked questions</h2>
+<details><summary>How much yarn for a crochet throw blanket?</summary><p>It depends on yarn weight and stitch, which is why the swatch method exists. The worked example above — a dense 50 × 60 inch throw whose 4 × 4 inch swatch weighs 8 g — needs 1,500 g exact, 17 × 100 g skeins with allowance. A lacier stitch in the same yarn could need half that. Weigh your swatch and enter it above.</p></details>
+<details><summary>How do I calculate yarn from a swatch?</summary><p>Divide project area by swatch area, multiply by swatch weight. A 50 × 60 blanket is 3,000 sq in; a 4 × 4 swatch is 16 sq in; the ratio is 187.5, so an 8 g swatch scales to 1,500 g. Convert grams to yards with your skein label ratio, add 10%, and round up to whole skeins.</p></details>
+<details><summary>What is a dye lot and why does it matter?</summary><p>Yarn is dyed in batches called dye lots, printed on the label. Colour can shift slightly between batches, and in a large flat piece the shift reads as a stripe. Buying the full quantity in one lot — which the rounded-up buy figure helps you do in a single order — removes the risk.</p></details>
+<details><summary>Can I estimate yarn without a swatch?</summary><p>Yes, with the rough-estimate mode: project area × a yards-per-square-inch rate for your yarn weight and stitch. It is a starting guess for budgeting or a first shop visit, not a guarantee. For anything larger than a scarf, swatch and weigh before buying the full amount.</p></details>
+<details><summary>Yards or metres, grams or ounces?</summary><p>Enter skein length in yards or metres with the unit selector; results show both. Weight is in grams because ball bands worldwide print grams and kitchen scales read them directly. Project and swatch dimensions switch between inches and centimetres.</p></details>
+<details><summary>What do I do with the leftover?</summary><p>The expected leftover is shown so you can plan: a matching hat, a border in the same yarn, or keeping one unopened skein returnable with its receipt. If leftover is tiny, that is information too — your allowance is doing real work, so do not trim the buy count.</p></details>
+<h2>Sources &amp; notes</h2>
+<p>Yarn weight categories and typical hook ranges follow the <a href="https://www.craftyarncouncil.com/standards" rel="noopener">Craft Yarn Council standards</a>, summarised in our own words. The yards-per-square-inch rates in estimate mode are our own rough starting guesses, labelled as such wherever they appear — they are not a substitute for a weighed swatch, and no competitor's yardage table was used. Skein yardage and weight always come from your ball band; if the band and any website disagree, the band wins.</p>
+<h2>Related calculators</h2><div class="grid">
+<a class="card" href="/blanket-size-calculator/"><div class="icon"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="10" width="34" height="28" rx="3" fill="#f2c6a0"/><path d="M7 19h34M7 28h34M16 10v28M25 10v28M34 10v28" stroke="#8a2c4e" stroke-width="2.2"/></svg></div><h3>Blanket size calculator</h3><p>Starting chain and rows for baby, throw, twin, queen or custom sizes, fitted to your pattern repeat.</p><p class="go">Calculate blanket size →</p></a>
+<a class="card" href="/gauge-calculator/"><div class="icon"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="14" width="36" height="20" rx="3" fill="#fbe9ee" stroke="#8a2c4e" stroke-width="2.4"/><path d="M13 14v8M20 14v11M27 14v8M34 14v11M41 14v8" stroke="#8a2c4e" stroke-width="2.4"/></svg></div><h3>Gauge calculator</h3><p>Your gauge vs the pattern's: resized dimensions, adjusted counts, hook direction.</p><p class="go">Calculate gauge →</p></a>
+</div><p>See <a href="/">all crochet calculators</a> on the homepage.</p>
+<p class="updated">Last updated 30 December 2026 · <a href="/about/">About DevTech Labs</a></p>
+<section><h2>Reference</h2><p>For yarn weight categories and standard gauge and hook ranges, see the <a href="https://www.craftyarncouncil.com/standards" rel="noopener">Craft Yarn Council standards</a>.</p></section>
+</div></main>
+<script src="/assets/shared.js" defer></script>
+<script src="/assets/yarn.js" defer></script>
+<footer class="site"><div class="wrap">
+<div class="footgrid">
+<div><h3>Crochet Calculators</h3><p>Free swatch-first calculators for blanket size, yarn quantity and gauge — exact numbers and buy numbers side by side, with a project plan you can copy or print.</p><p class="small">Built by DevTech Labs (Muhammad Hamza).</p></div>
+<div><h3>Calculators</h3><ul><li><a href="/blanket-size-calculator/">Blanket size calculator</a></li><li><a href="/yarn-calculator/">Yarn calculator</a></li><li><a href="/gauge-calculator/">Gauge calculator</a></li></ul></div>
+<div><h3>Site</h3><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy-policy/">Privacy policy</a></li><li><a href="/cookie-policy/">Cookie policy</a></li><li><a href="/terms/">Terms &amp; disclaimer</a></li></ul></div>
+</div>
+<p class="small">Estimates only: your swatch, your tension and your yarn label always win over any calculator. Buy yarn in one dye lot. Last updated 30 December 2026.</p>
+<p class="small">© 2026 DevTech Labs · Muhammad Hamza</p>
+</div></footer>
+<script src="/assets/i18n.js" defer></script>
+</body>
+</html>

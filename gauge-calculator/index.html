@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crochet Gauge Calculator — Resize Any Pattern</title>
+<meta name="description" content="Compare pattern gauge with yours: how big the piece really comes out, stitches and rows to work for the target size, and which way to change hook.">
+<link rel="canonical" href="https://crochet.devtechlabs.xyz/gauge-calculator/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#6d213c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Crochet Calculators by DevTech Labs">
+<meta property="og:title" content="Crochet Gauge Calculator — Resize Any Pattern">
+<meta property="og:description" content="Compare pattern gauge with yours: how big the piece really comes out, stitches and rows to work for the target size, and which way to change hook.">
+<meta property="og:url" content="https://crochet.devtechlabs.xyz/gauge-calculator/">
+<meta property="og:image" content="https://crochet.devtechlabs.xyz/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://crochet.devtechlabs.xyz/og.png">
+<meta name="twitter:title" content="Crochet Gauge Calculator — Resize Any Pattern">
+<meta name="twitter:description" content="Compare pattern gauge with yours: how big the piece really comes out, stitches and rows to work for the target size, and which way to change hook.">
+<link rel="stylesheet" href="/assets/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://crochet.devtechlabs.xyz/"}, {"@type": "ListItem", "position": 2, "name": "Gauge Calculator", "item": "https://crochet.devtechlabs.xyz/gauge-calculator/"}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="brand" href="/"><img class="logo-mark" src="/logo.svg" width="38" height="38" alt="" aria-hidden="true"><span>Crochet Calculators<small>by DevTech Labs</small></span></a>
+<nav aria-label="Main"><a href="/blanket-size-calculator/">Blanket</a><a href="/yarn-calculator/">Yarn</a><a href="/gauge-calculator/" aria-current="page">Gauge</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="/">Home</a> › Gauge calculator</p>
+<h1>Crochet gauge calculator: your gauge vs the pattern</h1>
+<div class="tip"><p><strong>Quick answer:</strong> if the pattern gauge is 20 stitches per 4 inches and yours is 16, your stitches are bigger, so following the pattern count makes the piece <strong>25% wider</strong> than intended — a 40-inch blanket comes out 50 inches. To hit 40 inches at your gauge, work <strong>160 stitches instead of the pattern's 200</strong>, or swatch again with a <strong>smaller hook</strong>. Fewer stitches per inch always means bigger fabric; that direction is the whole game, and this calculator keeps it straight.</p></div>
+<p class="lede">Enter the pattern's gauge, your swatch gauge and the target size. Get the resized dimensions if you follow the pattern count, the adjusted stitch and row counts if you don't, and plain hook-size direction.</p>
+<section class="calc" aria-label="Gauge calculator">
+<h2>Calculate your gauge</h2>
+<fieldset><legend>Units</legend><div class="seg">
+<label><input type="radio" name="units" value="in" checked><span>Inches</span></label>
+<label><input type="radio" name="units" value="cm"><span>Centimetres</span></label>
+</div></fieldset>
+<fieldset><legend>Pattern gauge (from the pattern)</legend>
+<div class="fields compact">
+<div class="field"><label for="pat-sts">Pattern gauge — stitches<span class="hint">Stitches per <span data-gauge-basis>4 inches</span> as the pattern states</span></label><input id="pat-sts" type="number" inputmode="decimal" min="0" step="0.5" value="20"></div>
+<div class="field"><label for="pat-rows">Pattern gauge — rows<span class="hint">Rows per <span data-gauge-basis>4 inches</span> as the pattern states</span></label><input id="pat-rows" type="number" inputmode="decimal" min="0" step="0.5" value="16"></div>
+</div></fieldset>
+<fieldset><legend>Your gauge (from your swatch)</legend>
+<div class="fields compact">
+<div class="field"><label for="your-sts">Your gauge — stitches<span class="hint">Counted in the middle of your blocked swatch, per <span data-gauge-basis>4 inches</span></span></label><input id="your-sts" type="number" inputmode="decimal" min="0" step="0.5" value="16"></div>
+<div class="field"><label for="your-rows">Your gauge — rows<span class="hint">Rows per <span data-gauge-basis>4 inches</span> in the same swatch</span></label><input id="your-rows" type="number" inputmode="decimal" min="0" step="0.5" value="13"></div>
+</div></fieldset>
+<div class="fields compact">
+<div class="field"><label for="width">Target width (<span data-unit>inches</span>)<span class="hint">The finished width the pattern promises</span></label><input id="width" type="number" inputmode="decimal" min="0" step="0.5" value="40"></div>
+<div class="field"><label for="length">Target length (<span data-unit>inches</span>)<span class="hint">The finished length the pattern promises</span></label><input id="length" type="number" inputmode="decimal" min="0" step="0.5" value="50"></div>
+</div>
+<div class="results" aria-live="polite">
+<p class="small" style="margin:0">If you follow the pattern count</p>
+<p class="big" id="r-head">Following the pattern count, yours comes out 25% wider</p>
+<p id="r-sub" style="margin:.2em 0"></p>
+<div class="result-grid">
+<div class="stat"><b id="r-resized">50.0 in (127 cm) × 61.5 in (156 cm)</b><span>Resized piece at your gauge</span></div>
+<div class="stat"><b id="r-work">160 sts × 163 rows</b><span>Work this for the target size</span></div>
+<div class="stat"><b id="r-pattern">200 sts × 200 rows</b><span>Pattern count for comparison</span></div>
+</div>
+<p id="r-advice" class="small"></p>
+</div>
+<div class="shop"><h3>Your project plan</h3>
+<p class="small">Copy it into your notes app, or print just the plan and tuck it into your project bag. Your inputs also save automatically on this device (localStorage only — see the <a href="/cookie-policy/">cookie policy</a>), so the project is still here when you come back.</p>
+<p class="small" id="saved-note"></p>
+<pre id="project-plan" aria-live="polite"></pre>
+<div class="btnrow"><button class="btn" id="copy-plan" type="button">Copy project plan</button><button class="btn secondary" id="print-plan" type="button">Print project plan</button><button class="btn secondary" id="clear-saved" type="button">Clear saved project</button></div></div>
+</section>
+<h2>How to use this calculator</h2>
+<ol class="steps">
+<li><strong>Read the pattern gauge properly.</strong> It states stitches and rows over a measured width — usually 4 inches or 10 cm — in a named stitch, sometimes after blocking. Enter it exactly as stated; if the pattern gives gauge over a different width, scale it to 4 inches first (stitches ÷ width × 4).</li>
+<li><strong>Swatch in the pattern stitch</strong> with your yarn and the suggested hook, bigger than the gauge width, then wash and block it as the finished piece will be treated. Count stitches and rows across the middle 4 inches. Half-stitches count: 16.5 is a real and useful answer.</li>
+<li><strong>Enter the target size</strong> — the finished width and length the pattern promises for your size. The calculator shows what the pattern count produces at your gauge, and the count that produces the target at your gauge.</li>
+<li><strong>Choose your fix.</strong> Change hook to match gauge (smaller hook if your stitches are too big — fewer per 4 inches than the pattern; bigger hook if too small), or keep your hook and work the adjusted count. For blankets the adjusted count is usually fine; for fitted garments, matching gauge also preserves drape and shaping, so the hook route is safer.</li>
+<li><strong>Re-swatch after any hook change.</strong> One hook size rarely moves gauge by a predictable amount. The direction is reliable; the distance is not, which is why this tool gives direction only and asks for a fresh swatch.</li>
+</ol>
+<h2>The formula</h2>
+<div class="formula">Resized width = target width × pattern gauge ÷ your gauge<br>Stitches to work = target width × (your gauge ÷ 4) &nbsp;·&nbsp; Rows to work = target length × (your row gauge ÷ 4)<br>Pattern count = target width × (pattern gauge ÷ 4)</div>
+<p>The direction trips up almost everyone once, so say it plainly: <strong>fewer stitches per inch means each stitch is wider, so the same count makes wider fabric.</strong> That is why resized width divides by <em>your</em> gauge — pattern 20, yours 16 gives 40 × 20 ÷ 16 = 50 inches, 25% wider. Reverse the numbers and the piece shrinks. Row gauge works the same way for length, with one mercy: length can usually be corrected by adding or dropping rows, while width is locked in from the foundation chain.</p>
+<h2>Worked examples</h2>
+<h3>Example 1 — your stitches are bigger: pattern 20, yours 16</h3>
+<p>Target 40 × 50 inches; pattern gauge 20 sts × 16 rows, yours 16 sts × 13 rows per 4 inches. Pattern count = 40 × 5 = <strong>200 stitches</strong> and 50 × 4 = <strong>200 rows</strong>. At your gauge that count measures 40 × 20 ÷ 16 = <strong>50 inches wide</strong> (25% wider) and 50 × 16 ÷ 13 ≈ <strong>61.5 inches long</strong>. To hit the target instead: 40 × 4 = <strong>160 stitches</strong> and 50 × 3.25 ≈ <strong>163 rows</strong> — or try a smaller hook and re-swatch. This is the calculator's default.</p>
+<h3>Example 2 — your stitches are smaller: pattern 12, yours 14</h3>
+<p>A double-crochet throw, target 50 × 60 inches; pattern gauge 12 sts × 7 rows, yours 14 sts × 8 rows. Pattern count = 50 × 3 = <strong>150 stitches</strong>, 60 × 1.75 = <strong>105 rows</strong>. At your tighter gauge it comes out 50 × 12 ÷ 14 ≈ <strong>42.9 inches wide</strong> (about 14% narrower) and 52.5 inches long — a lapghan wearing a throw's yarn budget. Work <strong>175 stitches × 120 rows</strong> for the target, or go up a hook size and re-swatch.</p>
+<h3>Example 3 — stitch gauge matches, row gauge doesn't</h3>
+<p>Target length 60 inches; pattern row gauge 10 rows per 4 inches, yours 9. Following the pattern's 150 rows gives 60 × 10 ÷ 9 ≈ <strong>66.7 inches</strong> — nearly 7 inches long. Work 60 × 9 ÷ 4 = <strong>135 rows</strong> instead. For a blanket this is the easy fix; for a sweater with armhole shaping placed by row count, match row gauge with a hook change or recalculate every shaping row.</p>
+<h2>Gauge basics</h2>
+<p>How gauge behaves, in our own summary. The one-line version: stitch gauge controls width and is set at the chain; row gauge controls length and can often be negotiated row by row.</p>
+<div class="tablewrap"><table><thead><tr><th>Situation</th><th>What it means</th><th>Fix</th></tr></thead><tbody>
+<tr><td>Your sts per 4 in &lt; pattern</td><td>Your stitches are bigger; fabric comes out wider</td><td>Smaller hook, or work fewer stitches</td></tr>
+<tr><td>Your sts per 4 in &gt; pattern</td><td>Your stitches are smaller; fabric comes out narrower</td><td>Bigger hook, or work more stitches</td></tr>
+<tr><td>Within ~3% of pattern</td><td>Close enough for blankets and most eased garments</td><td>Proceed; re-check width after a few rows</td></tr>
+<tr><td>Stitch gauge matches, rows don't</td><td>Width right, length will drift</td><td>Adjust row count (blankets) or hook (shaped pieces)</td></tr>
+<tr><td>Gauge matches, fabric feels wrong</td><td>Right size, wrong drape — stiff or floppy</td><td>Change hook for fabric quality, then use adjusted counts</td></tr>
+</tbody></table></div>
+<p class="small">Blocking can move gauge by several percent, especially in natural fibres and lace. Swatch, block, then measure — in that order.</p>
+<h2>Common mistakes</h2>
+<ul class="tight">
+<li><strong>Getting the direction backwards.</strong> Fewer stitches per inch = bigger stitches = wider fabric = smaller hook to fix. If a result ever tells you the opposite, it is wrong; the worked examples above are the check.</li>
+<li><strong>Swatching too small.</strong> A swatch exactly 4 inches wide has no middle to measure — every stitch is an edge stitch. Crochet at least 6 inches across and count the centre 4.</li>
+<li><strong>Measuring before blocking.</strong> If the pattern gauge is stated after blocking and you measure off the hook, you are comparing two different fabrics. Treat the swatch exactly as the finished piece will be treated.</li>
+<li><strong>Matching stitch gauge and ignoring rows on shaped pieces.</strong> Blankets forgive row-gauge drift; armholes, necklines and sleeve caps do not. Know which kind of project you are in.</li>
+<li><strong>Changing yarn and expecting the same gauge.</strong> Same weight category is not same gauge. A substitute yarn needs its own swatch, and the <a href="/yarn-calculator/">yarn calculator</a> needs its own label numbers.</li>
+<li><strong>Chasing gauge with tension instead of hook size.</strong> Deliberately crocheting tighter or looser than natural rarely survives a whole blanket — you will relax back to your real tension by row twenty, and the width will wander with you. Change the hook, keep your hands honest.</li>
+</ul>
+<h2>Frequently asked questions</h2>
+<details><summary>My gauge is 16 stitches, the pattern says 20. What happens?</summary><p>Your stitches are bigger, so the pattern count makes fabric 20 ÷ 16 = 1.25 times as wide — 25% wider. Either work 20% fewer stitches (160 instead of 200 on a 40-inch target) or swatch with a smaller hook until you reach 20.</p></details>
+<details><summary>Should I change hook or change stitch count?</summary><p>For blankets, scarves and simple rectangles, adjusting the count is quick and safe — round it to your pattern repeat with the <a href="/blanket-size-calculator/">blanket size calculator</a>. For fitted garments, matching gauge with a hook change also keeps drape, shaping and yarn usage as designed, so prefer the hook.</p></details>
+<details><summary>How close does gauge need to be?</summary><p>Within about 3% is fine for most things. On a 50-inch blanket, 3% is 1.5 inches — noticeable but rarely fatal. Ten percent is 5 inches, which is a different blanket. The calculator shows the percentage so you can judge for your project.</p></details>
+<details><summary>Pattern gauge is per 10 cm, mine per 4 inches. Now what?</summary><p>Switch Units to Centimetres and enter both gauges per 10 cm, or stay in inches and convert: stitches per 4 inches = stitches per 10 cm × 1.016. Four inches is 10.16 cm, so the numbers are close but not identical — on a wide blanket the 1.6% difference is real.</p></details>
+<details><summary>Why does the calculator only give hook direction, not a size?</summary><p>Because how much one hook size moves gauge depends on your yarn, stitch and hands. Direction is physics; distance is personal. Change one size, re-swatch, and let your own fabric answer.</p></details>
+<details><summary>Does gauge affect how much yarn I need?</summary><p>Yes — looser gauge usually uses less yarn per area, tighter more, and a resized piece is a different area entirely. Once gauge is settled, weigh the swatch and run the <a href="/yarn-calculator/">yarn calculator</a> before buying.</p></details>
+<h2>Sources &amp; notes</h2>
+<p>Gauge conventions — measuring over 4 inches / 10 cm, counting the centre of a larger swatch, blocking before measuring — follow standard craft practice as summarised by the <a href="https://www.craftyarncouncil.com/standards" rel="noopener">Craft Yarn Council standards</a>, in our own words. The resizing maths is exact arithmetic on your two gauges; what it cannot capture is tension drift over a long project or blocking stretch in your specific yarn, which is why measuring the real piece after a few rows remains part of the method.</p>
+<h2>Related calculators</h2><div class="grid">
+<a class="card" href="/blanket-size-calculator/"><div class="icon"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="10" width="34" height="28" rx="3" fill="#f2c6a0"/><path d="M7 19h34M7 28h34M16 10v28M25 10v28M34 10v28" stroke="#8a2c4e" stroke-width="2.2"/></svg></div><h3>Blanket size calculator</h3><p>Turn a settled gauge into a starting chain and rows, rounded to your pattern repeat.</p><p class="go">Calculate blanket size →</p></a>
+<a class="card" href="/yarn-calculator/"><div class="icon"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><circle cx="22" cy="26" r="16" fill="#c04b6d"/><path d="M8 20c9-5 19-5 28 0M7 29c10-6 20-6 30 0M12 38c7-4 14-4 20 0M16 12c-3 9-3 19 1 28M27 11c-2 10-1 20 3 29" stroke="#fdf0f3" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></div><h3>Yarn calculator</h3><p>Exact yarn from a weighed swatch, skeins to buy in one dye lot, expected leftover.</p><p class="go">Calculate yarn →</p></a>
+</div><p>See <a href="/">all crochet calculators</a> on the homepage.</p>
+<p class="updated">Last updated 30 December 2026 · <a href="/about/">About DevTech Labs</a></p>
+<section><h2>Reference</h2><p>For standard gauge ranges by yarn weight and hook sizes, see the <a href="https://www.craftyarncouncil.com/standards" rel="noopener">Craft Yarn Council standards</a>.</p></section>
+</div></main>
+<script src="/assets/shared.js" defer></script>
+<script src="/assets/gauge.js" defer></script>
+<footer class="site"><div class="wrap">
+<div class="footgrid">
+<div><h3>Crochet Calculators</h3><p>Free swatch-first calculators for blanket size, yarn quantity and gauge — exact numbers and buy numbers side by side, with a project plan you can copy or print.</p><p class="small">Built by DevTech Labs (Muhammad Hamza).</p></div>
+<div><h3>Calculators</h3><ul><li><a href="/blanket-size-calculator/">Blanket size calculator</a></li><li><a href="/yarn-calculator/">Yarn calculator</a></li><li><a href="/gauge-calculator/">Gauge calculator</a></li></ul></div>
+<div><h3>Site</h3><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy-policy/">Privacy policy</a></li><li><a href="/cookie-policy/">Cookie policy</a></li><li><a href="/terms/">Terms &amp; disclaimer</a></li></ul></div>
+</div>
+<p class="small">Estimates only: your swatch, your tension and your yarn label always win over any calculator. Buy yarn in one dye lot. Last updated 30 December 2026.</p>
+<p class="small">© 2026 DevTech Labs · Muhammad Hamza</p>
+</div></footer>
+<script src="/assets/i18n.js" defer></script>
+</body>
+</html>
