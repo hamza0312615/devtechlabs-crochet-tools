@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Granny Square Calculator — Squares, Yarn & Layout</title>
+<meta name="description" content="Granny square calculator: how many squares for your blanket from your blocked square size, with joins, border, layout sketch and yarn by round.">
+<link rel="canonical" href="https://crochet.devtechlabs.xyz/granny-square-calculator/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#6d213c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Crochet Calculators by DevTech Labs">
+<meta property="og:title" content="Granny Square Calculator — Squares, Yarn & Layout">
+<meta property="og:description" content="Granny square calculator: how many squares for your blanket from your blocked square size, with joins, border, layout sketch and yarn by round.">
+<meta property="og:url" content="https://crochet.devtechlabs.xyz/granny-square-calculator/">
+<meta property="og:image" content="https://crochet.devtechlabs.xyz/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://crochet.devtechlabs.xyz/og.png">
+<meta name="twitter:title" content="Granny Square Calculator — Squares, Yarn & Layout">
+<meta name="twitter:description" content="Granny square calculator: how many squares for your blanket from your blocked square size, with joins, border, layout sketch and yarn by round.">
+<link rel="stylesheet" href="/assets/styles.css?v=20261231ux2">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://crochet.devtechlabs.xyz/"}, {"@type": "ListItem", "position": 2, "name": "Granny square calculator", "item": "https://crochet.devtechlabs.xyz/granny-square-calculator/"}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="brand" href="/"><img class="logo-mark" src="/logo.svg" width="38" height="38" alt="" aria-hidden="true"><span>Crochet Calculators<small>by DevTech Labs</small></span></a>
+<nav aria-label="Main"><a href="/blanket-size-calculator/">Blanket</a><a href="/yarn-calculator/">Yarn</a><a href="/gauge-calculator/">Gauge</a><a href="/circle-increase-calculator/">Circle</a><a href="/granny-square-calculator/" aria-current="page">Granny</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="/">Home</a> › Granny square calculator</p>
+<h1>Granny square calculator: squares, layout and yarn</h1>
+<div class="tip"><p><strong>Quick answer:</strong> a 50 × 60 inch throw in 6-inch squares is <strong>8 across × 10 down = 80 squares</strong> with no border. Measure one <em>blocked</em> square — half an inch of error per square is 4 inches across a row of eight. Enter your real square below and the count, finished size, layout and yarn follow.</p></div>
+<p class="lede">Make and block one square first, weigh it, then type in your blanket size. You get squares across and down, the honest finished size with joins and border, a layout sketch, and yarn split by round for colour planning.</p>
+<section class="calc" aria-label="Granny square calculator">
+<h2>Calculate your blanket</h2>
+<div class="fields compact">
+<div class="field"><label for="g-width">Blanket width (inches)</label><input id="g-width" type="number" inputmode="decimal" min="0" step="1" value="50"></div>
+<div class="field"><label for="g-length">Blanket length (inches)</label><input id="g-length" type="number" inputmode="decimal" min="0" step="1" value="60"></div>
+<div class="field"><label for="g-square">Your blocked square (inches)<span class="hint">Measure after blocking, edge to edge</span></label><input id="g-square" type="number" inputmode="decimal" min="0" step="0.25" value="6"></div>
+<div class="field"><label for="g-join">Width one join adds (inches)<span class="hint">0 for slip-stitch/invisible, about 0.125 for a raised join</span></label><input id="g-join" type="number" inputmode="decimal" min="0" step="0.125" value="0.125"></div>
+<div class="field"><label for="g-border">Border width per side (inches)</label><input id="g-border" type="number" inputmode="decimal" min="0" step="0.5" value="1"></div>
+<div class="field"><label for="g-rounds">Rounds per square</label><input id="g-rounds" type="number" inputmode="numeric" min="1" max="20" step="1" value="5"></div>
+<div class="field"><label for="g-square-g">One square weighs (grams)<span class="hint">Kitchen scale; sets all yarn figures</span></label><input id="g-square-g" type="number" inputmode="decimal" min="0" step="1" value="15"></div>
+<div class="field"><label for="g-join-g">Joining yarn per seam (grams)<span class="hint">Optional: join one seam, weigh the difference. 0 = covered by extra %</span></label><input id="g-join-g" type="number" inputmode="decimal" min="0" step="0.1" value="0"></div>
+<div class="field"><label for="g-skein-yd">Yards per skein<span class="hint">From the ball band</span></label><input id="g-skein-yd" type="number" inputmode="decimal" min="0" step="1" value="220"></div>
+<div class="field"><label for="g-skein-g">Grams per skein</label><input id="g-skein-g" type="number" inputmode="decimal" min="0" step="1" value="100"></div>
+<div class="field"><label for="g-extra">Extra allowance (%)<span class="hint">Tails, joining, one spare square</span></label><input id="g-extra" type="number" inputmode="decimal" min="0" step="1" value="10"></div>
+</div>
+<div class="results" aria-live="polite">
+<p class="big" id="r-head">72 squares — 8 across × 9 down</p>
+<p id="r-sub" style="margin:.2em 0"></p>
+<div class="result-grid">
+<div class="stat"><b id="r-squares">72</b><span>Squares to make</span></div>
+<div class="stat"><b id="r-finished">50.9 × 57.0 in</b><span>Finished size, joins + border</span></div>
+<div class="stat"><b id="r-buy">13 skeins</b><span>Skeins to buy, one dye lot</span></div>
+</div>
+<div id="r-layout"></div>
+<div id="r-rounds-table"></div>
+</div>
+<div class="shop"><h3>Your project plan</h3>
+<p class="small">Copy the plan into your notes, or print it for your project bag. Inputs save automatically on this device (localStorage only — see the <a href="/cookie-policy/">cookie policy</a>).</p>
+<p class="small" id="saved-note"></p>
+<pre id="project-plan" aria-live="polite"></pre>
+<div class="btnrow"><button class="btn" id="copy-plan" type="button">Copy project plan</button><button class="btn secondary" id="print-plan" type="button">Print project plan</button><button class="btn secondary" id="clear-saved" type="button">Clear saved project</button></div></div>
+</section>
+<h2>How the count works</h2>
+<p>The border comes off your target first — it is not made of squares. What is left is divided by one square plus one join, and rounded to the nearest whole square, because you cannot crochet 8.4 squares. Rounding to nearest (not always up) is why the finished blanket can land slightly under your target: the calculator shows the real finished size instead of hiding the difference, and tells you the blocked square size that would hit the target exactly at that layout. If that size is within about a quarter inch of your square, blocking can absorb it; if not, add or drop a column and compare.</p>
+<div class="formula">Squares across = round((width − 2 × border + join) ÷ (square + join))
+Finished width = across × square + (across − 1) × join + 2 × border
+Exact yarn = squares × weighed square + border estimate + joining</div>
+<h2>Worked example — the default throw</h2>
+<p>Target 50 × 60 inches, blocked square 6 inches weighing 15 g, join adds ⅛ inch, border 1 inch per side. Across: (50 − 2 + 0.125) ÷ 6.125 = 7.86 → <strong>8</strong>. Down: (60 − 2 + 0.125) ÷ 6.125 = 9.49 → <strong>9</strong>. That is <strong>72 squares</strong>, finished about <strong>50.9 × 57.0 inches</strong> — width lands well, length is 3 inches short of target, which is exactly the kind of thing to know <em>before</em> making 72 squares. Options: block squares to 6.33 inches tall, widen the border to 2.5 inches top and bottom, or accept a 57-inch throw. Yarn: squares 72 × 15 g = 1,080 g, border estimated 88 g from the square's own density, exact total about 1,168 g; with 10% extra, buy <strong>13 skeins</strong> of 100 g in one dye lot.</p>
+<h2>Why outer rounds eat the yarn</h2>
+<p>In a classic granny square, round 1 has 4 clusters, round 2 has 8, round 3 has 12 — every round adds 4 clusters, so round 5 uses roughly five times the yarn of round 1. If each round is a different colour, the colours are nowhere near equal: in the example above the five rounds split about 72 g, 144 g, 216 g, 288 g and 360 g across all 72 squares. The centre colour is a scrap-buster; the outer colour is a serious purchase. The table in the calculator does this split for your rounds and weighed square (corner chains ignored, so treat it as a close estimate, and let the extra allowance cover the chains).</p>
+<h2>Granny squares by blanket size</h2>
+<p>Nearest whole squares, no border or join counted. Measure your blocked square and read across.</p>
+<div class="tablewrap"><table><thead><tr><th>Blanket</th><th class="num">4 in squares</th><th class="num">5 in</th><th class="num">6 in</th><th class="num">8 in</th></tr></thead><tbody>
+<tr><td>Baby 36 × 36 in</td><td class="num">81 (9×9)</td><td class="num">49 (7×7)</td><td class="num">36 (6×6)</td><td class="num">25 (5×5)</td></tr>
+<tr><td>Lap 36 × 48 in</td><td class="num">108 (9×12)</td><td class="num">70 (7×10)</td><td class="num">48 (6×8)</td><td class="num">30 (5×6)</td></tr>
+<tr><td>Throw 50 × 60 in</td><td class="num">195 (13×15)</td><td class="num">120 (10×12)</td><td class="num">80 (8×10)</td><td class="num">48 (6×8)</td></tr>
+<tr><td>Twin 66 × 90 in</td><td class="num">391 (17×23)</td><td class="num">234 (13×18)</td><td class="num">165 (11×15)</td><td class="num">88 (8×11)</td></tr>
+<tr><td>Queen 90 × 95 in</td><td class="num">552 (23×24)</td><td class="num">342 (18×19)</td><td class="num">240 (15×16)</td><td class="num">132 (11×12)</td></tr>
+<tr><td>King 106 × 95 in</td><td class="num">648 (27×24)</td><td class="num">399 (21×19)</td><td class="num">288 (18×16)</td><td class="num">156 (13×12)</td></tr>
+</tbody></table></div>
+<h2>Common mistakes</h2>
+<ul class="tight">
+<li><strong>Counting from an unblocked square.</strong> Squares relax and grow when blocked and joined; a square that measures 5.5 inches off the hook often blocks to 6. Count from the blocked size or the blanket grows a column wider than planned.</li>
+<li><strong>Forgetting the border eats squares.</strong> A 2-inch border on a 50-inch throw leaves 46 inches for squares — at 6 inches that is the difference between 8 columns and 7.</li>
+<li><strong>Equal yarn per colour.</strong> Outer rounds use far more (see above). Buying equal skeins of five colours leaves the outer colour short and the centre colour with a lifetime supply.</li>
+<li><strong>Joining yarn from nowhere.</strong> Seventy-two squares have 127 seams. Whipstitch or slip-stitch joining is modest, but a join-as-you-go final round is part of the square — weigh accordingly, or let the 10% allowance carry it and buy in one dye lot.</li>
+<li><strong>Making every square before joining any.</strong> Join the first row, measure it, and only then commit. One row tells you your real join width and blocked size together.</li>
+</ul>
+<h2>Frequently asked questions</h2>
+<details><summary>How many granny squares do I need for a blanket?</summary><p>Divide the blanket size (minus border) by your blocked square size, round each direction to whole squares, and multiply. A 50 × 60 inch throw in 6-inch squares with no border is 8 × 10 = 80 squares; the table above covers common sizes.</p></details>
+<details><summary>How much yarn does a granny square blanket take?</summary><p>Weigh one finished square and multiply by the square count, then add border and joining. Seventy-two squares at 15 g is 1,080 g before border — about 13 skeins of 100 g with a 10% allowance. Your square's weight beats any chart.</p></details>
+<details><summary>What size should my granny squares be?</summary><p>Whatever your yarn and rounds produce — 4 to 6 inches is common for worsted. Smaller squares mean more colour play and much more joining; 6-inch squares balance speed and assembly for most blankets.</p></details>
+<details><summary>Why is my finished blanket smaller than the target?</summary><p>Whole squares rarely divide a target exactly, and rounding to nearest can land under. The calculator shows the finished size up front; fix a shortfall with a wider border, slightly larger blocked squares, or one more row.</p></details>
+<details><summary>Does the joining method change the count?</summary><p>Yes, a little. A flat slip-stitch or mattress join adds almost no width; a raised join or join-as-you-go with a chain space can add ⅛ inch or more per seam, which over ten squares is over an inch. Enter your join width above.</p></details>
+<h2>Sources &amp; notes</h2>
+<p>Yarn weight categories and standard gauge practice follow the <a href="https://www.craftyarncouncil.com/standards" rel="noopener">Craft Yarn Council standards</a>, in our own words. Blanket sizes are typical finished dimensions; patterns differ by a few inches. The square count is exact arithmetic from your inputs; yarn figures are estimates from your weighed square, with the border estimated from the square's own yarn density.</p>
+<h2>Related calculators</h2><div class="grid">
+<a class="card" href="/blanket-size-calculator/"><div class="icon"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="10" width="34" height="28" rx="3" fill="#f2c6a0"/><path d="M7 19h34M7 28h34M16 10v28M25 10v28M34 10v28" stroke="#8a2c4e" stroke-width="2.2"/></svg></div><h3>Blanket size calculator</h3><p>Starting chain and rows from size and gauge, rounded to your pattern repeat.</p><p class="go">Calculate blanket size →</p></a>
+<a class="card" href="/yarn-calculator/"><div class="icon"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><circle cx="22" cy="26" r="16" fill="#c04b6d"/><path d="M8 20c9-5 19-5 28 0M7 29c10-6 20-6 30 0M12 38c7-4 14-4 20 0M16 12c-3 9-3 19 1 28M27 11c-2 10-1 20 3 29" stroke="#fdf0f3" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></div><h3>Yarn calculator</h3><p>Exact yarn from a weighed swatch, skeins to buy in one dye lot, expected leftover.</p><p class="go">Calculate yarn →</p></a>
+<a class="card" href="/circle-increase-calculator/"><div class="icon"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17" fill="none" stroke="#8a2c4e" stroke-width="3"/><circle cx="24" cy="24" r="10" fill="none" stroke="#c04b6d" stroke-width="3"/><circle cx="24" cy="24" r="3.5" fill="#8a2c4e"/></svg></div><h3>Circle increase calculator</h3><p>Flat circles round by round, increases staggered so it stays round.</p><p class="go">Calculate my circle →</p></a>
+</div><p>See <a href="/">all crochet calculators</a> on the homepage.</p>
+<p class="updated">Last updated 31 December 2026 · <a href="/about/">About DevTech Labs</a></p>
+<section><h2>Reference</h2><p>For standard gauge ranges by yarn weight and hook sizes, see the <a href="https://www.craftyarncouncil.com/standards" rel="noopener">Craft Yarn Council standards</a>.</p></section>
+</div></main>
+<script src="/assets/shared.js" defer></script>
+<script src="/assets/granny.js" defer></script>
+<footer class="site"><div class="wrap">
+<div class="footgrid">
+<div><h3>Crochet Calculators</h3><p>Free swatch-first calculators for blanket size, yarn quantity, gauge, flat circles and granny squares — exact numbers and buy numbers side by side, with a project plan you can copy or print.</p><p class="small">Built by DevTech Labs (Muhammad Hamza).</p></div>
+<div><h3>Calculators</h3><ul><li><a href="/blanket-size-calculator/">Blanket size calculator</a></li><li><a href="/yarn-calculator/">Yarn calculator</a></li><li><a href="/gauge-calculator/">Gauge calculator</a></li><li><a href="/circle-increase-calculator/">Circle increase calculator</a></li><li><a href="/granny-square-calculator/">Granny square calculator</a></li></ul></div>
+<div><h3>Site</h3><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy-policy/">Privacy policy</a></li><li><a href="/cookie-policy/">Cookie policy</a></li><li><a href="/terms/">Terms &amp; disclaimer</a></li></ul></div>
+</div>
+<p class="small">Estimates only: your swatch, your tension and your yarn label always win over any calculator. Buy yarn in one dye lot. Last updated 31 December 2026.</p>
+<p class="small">© 2026 DevTech Labs · Muhammad Hamza</p>
+</div></footer>
+<script src="/assets/i18n.js?v=20261231granny" defer></script>
+</body>
+</html>
