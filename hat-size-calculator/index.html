@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crochet Hat Size Calculator — Crown, Stitches & Yarn</title>
+<meta name="description" content="Crochet hat size calculator: crown diameter, stitch count and rounds from head size, gauge and your swatch's real stretch, plus yarn from a weighed swatch.">
+<link rel="canonical" href="https://crochet.devtechlabs.xyz/hat-size-calculator/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#6d213c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Crochet Calculators by DevTech Labs">
+<meta property="og:title" content="Crochet Hat Size Calculator — Crown, Stitches & Yarn">
+<meta property="og:description" content="Crochet hat size calculator: crown diameter, stitch count and rounds from head size, gauge and your swatch's real stretch, plus yarn from a weighed swatch.">
+<meta property="og:url" content="https://crochet.devtechlabs.xyz/hat-size-calculator/">
+<meta property="og:image" content="https://crochet.devtechlabs.xyz/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://crochet.devtechlabs.xyz/og.png">
+<meta name="twitter:title" content="Crochet Hat Size Calculator — Crown, Stitches & Yarn">
+<meta name="twitter:description" content="Crochet hat size calculator: crown diameter, stitch count and rounds from head size, gauge and your swatch's real stretch, plus yarn from a weighed swatch.">
+<link rel="stylesheet" href="/assets/styles.css?v=20261231motion">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://crochet.devtechlabs.xyz/"}, {"@type": "ListItem", "position": 2, "name": "Hat size calculator", "item": "https://crochet.devtechlabs.xyz/hat-size-calculator/"}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="brand" href="/"><img class="logo-mark" src="/logo.svg" width="38" height="38" alt="" aria-hidden="true"><span>Crochet Calculators<small>by DevTech Labs</small></span></a>
+<nav aria-label="Main"><a href="/blanket-size-calculator/">Blanket</a><a href="/yarn-calculator/">Yarn</a><a href="/gauge-calculator/">Gauge</a><a href="/circle-increase-calculator/">Circle</a><a href="/granny-square-calculator/">Granny</a><a href="/hat-size-calculator/" aria-current="page">Hat</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="/">Home</a> › Hat size calculator</p>
+<h1>Crochet hat size calculator: crown, stitches and yarn</h1>
+<div class="tip"><p><strong>Quick answer:</strong> for a 22-inch head in double crochet at 12 stitches per 4 inches, make the hat <strong>20 inches around — 60 stitches</strong> — increasing the flat crown to <strong>6.37 inches across</strong> (circumference ÷ π), then work even to about 8.5 inches tall. How much smaller than the head? That depends on how much your fabric stretches, which is why this calculator asks you to stretch your swatch instead of trusting a fixed 1-or-2-inch rule.</p></div>
+<p class="lede">Measure the head, stretch your swatch, enter your gauge. You get the finished circumference your fabric can actually grip with, the stitch count rounded to whole increase rounds, every crown round written out, and yarn from the swatch's weight.</p>
+<section class="calc" aria-label="Crochet hat size calculator">
+<h2>Calculate your hat</h2>
+<div class="fields compact">
+<div class="field"><label for="h-head">Head circumference (inches)<span class="hint">Tape around forehead, above ears, where the brim sits</span></label><input id="h-head" type="number" inputmode="decimal" min="0" step="0.25" value="22"></div>
+<div class="field"><label for="h-stitch">Stitch</label><select id="h-stitch"><option value="sc">Single crochet (sc) — 6 increases/round</option><option value="hdc">Half double crochet (hdc) — 8 increases/round</option><option value="dc" selected>Double crochet (dc) — 12 increases/round</option></select></div>
+<div class="field"><label for="h-relaxed">Swatch width, relaxed (inches)<span class="hint">Your gauge swatch, lying flat</span></label><input id="h-relaxed" type="number" inputmode="decimal" min="0" step="0.25" value="4"></div>
+<div class="field"><label for="h-stretched">Same swatch, stretched (inches)<span class="hint">Pull sideways firmly, as far as it comfortably goes</span></label><input id="h-stretched" type="number" inputmode="decimal" min="0" step="0.25" value="5"></div>
+<div class="field"><label for="h-sts">Stitches per 4 inches</label><input id="h-sts" type="number" inputmode="decimal" min="0" step="0.5" value="12"></div>
+<div class="field"><label for="h-rows">Rows per 4 inches</label><input id="h-rows" type="number" inputmode="decimal" min="0" step="0.5" value="7"></div>
+<div class="field"><label for="h-height">Finished height (inches)<span class="hint">Centre of crown to brim edge, worn</span></label><input id="h-height" type="number" inputmode="decimal" min="0" step="0.25" value="8.5"></div>
+<div class="field"><label for="h-style">Style</label><select id="h-style"><option value="fitted" selected>Fitted beanie</option><option value="folded">Folded brim (+2.5 in to crochet)</option><option value="slouch">Slouch (+2 in to crochet)</option></select></div>
+<div class="field"><label for="h-swatch-h">Swatch height (inches)</label><input id="h-swatch-h" type="number" inputmode="decimal" min="0" step="0.25" value="4"></div>
+<div class="field"><label for="h-swatch-g">Swatch weighs (grams)<span class="hint">Kitchen scale; sets all yarn figures</span></label><input id="h-swatch-g" type="number" inputmode="decimal" min="0" step="1" value="12"></div>
+<div class="field"><label for="h-skein-yd">Yards per skein<span class="hint">From the ball band</span></label><input id="h-skein-yd" type="number" inputmode="decimal" min="0" step="1" value="220"></div>
+<div class="field"><label for="h-skein-g">Grams per skein</label><input id="h-skein-g" type="number" inputmode="decimal" min="0" step="1" value="100"></div>
+<div class="field"><label for="h-extra">Extra allowance (%)<span class="hint">Tails, pom-pom, swatching</span></label><input id="h-extra" type="number" inputmode="decimal" min="0" step="1" value="10"></div>
+</div>
+<div class="results" aria-live="polite">
+<p class="big" id="r-head">60 stitches around — crown 6.37 in across</p>
+<p id="r-sub" style="margin:.2em 0"></p>
+<div class="result-grid">
+<div class="stat"><b id="r-sts">60</b><span>Stitches around</span></div>
+<div class="stat"><b id="r-crown">6.37 in</b><span>Crown diameter, flat</span></div>
+<div class="stat"><b id="r-buy">2 skeins</b><span>Skeins to buy, one dye lot</span></div>
+</div>
+<div id="r-warn"></div>
+<div id="r-rounds"></div>
+</div>
+<div class="shop"><h3>Your project plan</h3>
+<p class="small">Copy the plan into your notes, or print it for your project bag. Inputs save automatically on this device (localStorage only — see the <a href="/cookie-policy/">cookie policy</a>).</p>
+<p class="small" id="saved-note"></p>
+<pre id="project-plan" aria-live="polite"></pre>
+<div class="btnrow"><button class="btn" id="copy-plan" type="button">Copy project plan</button><button class="btn secondary" id="print-plan" type="button">Print project plan</button><button class="btn secondary" id="clear-saved" type="button">Clear saved project</button></div></div>
+</section>
+<h2>Why ease should come from your swatch, not a rule</h2>
+<p>Hat charts disagree about negative ease — some say 1 inch smaller than the head, some 2 inches — because both are right for <em>some</em> fabric. A springy wool double-crochet fabric stretches 25% or more and grips happily made 2 inches small. A firm single-crochet cotton fabric may stretch only 5–8%; make that hat 2 inches small and it simply will not go on, or it rides up all day. The fixed rule cannot know which fabric you are holding. Your swatch can.</p>
+<p>So stretch it. This calculator wears the hat at about 40% of your swatch's measured stretch capacity, capped at 12% so very stretchy fabric is not made absurdly small: a 25%-stretch swatch gives 10% worn stretch (a 22-inch head gets a 20-inch hat, the classic 2 inches of ease), while an 8%-stretch cotton gives about 3% (a 21.3-inch hat, under an inch of ease — all that fabric can honestly give). If your swatch barely stretches at all, the calculator warns you and suggests a ribbed brim or elastic thread instead of pretending the maths will grip.</p>
+<div class="formula">Worn stretch = min(40% × swatch stretch, 12%)
+Finished circumference = head ÷ (1 + worn stretch)
+Stitches = circumference × stitches per inch, rounded to whole increase rounds
+Crown diameter = finished circumference ÷ π</div>
+<h2>Worked example — the default hat</h2>
+<p>Head 22 inches. Swatch 4 inches relaxed, 5 inches stretched — 25% stretch capacity, so worn stretch is 10% and the target circumference is 22 ÷ 1.10 = <strong>20 inches</strong>. Gauge 12 dc per 4 inches is 3 stitches per inch, so 20 × 3 = <strong>60 stitches</strong>, already a whole number of 12-stitch increase rounds: 5 crown rounds. Crown diameter 20 ÷ π = <strong>6.37 inches</strong> — increase until the flat circle measures that, then stop, whatever round you are on. Height 8.5 inches at 7 rows per 4 inches is about 15 rounds total, so 10 even rounds after the crown. Yarn: the hat's fabric area is about 138 square inches; a 4 × 4 inch swatch weighing 12 g gives about <strong>104 g exact</strong> — just over one 100 g skein, which is exactly the kind of thing to know before you start. With the 10% allowance, buy <strong>2 skeins in one dye lot</strong>; most of the second skein comes back as leftover for a pom-pom or the next hat.</p>
+<h2>The flat-circle check most calculators skip</h2>
+<p>Standard increase counts (6 for sc, 8 for hdc, 12 for dc) assume a standard stitch shape. A flat circle actually needs 2π × (stitches per inch ÷ rows per inch) new stitches per round — if your gauge is taller or wider than standard, the standard count makes the crown cup or ruffle, and no chart will tell you why. This calculator computes the increase your own gauge wants and warns when it disagrees with the standard count by more than 15%. The fix is simple and honest: measure the crown diameter with a tape and stop increasing at the target diameter, adding or skipping a round if your circle disagrees with the round count. The <a href="/circle-increase-calculator/">circle increase calculator</a> writes out flat circles the same way.</p>
+<h2>Crochet hat size chart</h2>
+<p>Head ranges follow Craft Yarn Council sizing; finished hat assumes a typical stretchy fabric worn at about 10% stretch. Your swatch test above beats this chart whenever the two disagree, and a tape measure on the real head beats both.</p>
+<div class="tablewrap"><table><thead><tr><th>Size</th><th class="num">Head (in)</th><th class="num">Finished hat (in)</th><th class="num">Crown diameter (in)</th><th class="num">Height (in)</th></tr></thead><tbody>
+<tr><td>Preemie</td><td class="num">9–12</td><td class="num">9.5</td><td class="num">3.0</td><td class="num">4.5</td></tr>
+<tr><td>Baby</td><td class="num">14–16</td><td class="num">13.6</td><td class="num">4.3</td><td class="num">5.5</td></tr>
+<tr><td>Toddler</td><td class="num">16–18</td><td class="num">15.5</td><td class="num">4.9</td><td class="num">6.5</td></tr>
+<tr><td>Child</td><td class="num">18–20</td><td class="num">17.3</td><td class="num">5.5</td><td class="num">7.5</td></tr>
+<tr><td>Tween / adult small</td><td class="num">20–22</td><td class="num">19.1</td><td class="num">6.1</td><td class="num">8</td></tr>
+<tr><td>Adult woman</td><td class="num">21–23</td><td class="num">20</td><td class="num">6.4</td><td class="num">8.5</td></tr>
+<tr><td>Adult man</td><td class="num">22–24</td><td class="num">20.9</td><td class="num">6.7</td><td class="num">9</td></tr>
+</tbody></table></div>
+<h2>Common mistakes</h2>
+<ul class="tight">
+<li><strong>Crown diameter from the head, not the hat.</strong> Dividing the head circumference by π gives a crown for a hat with no ease at all — it will be loose and slide over the eyes. Divide the <em>finished</em> circumference.</li>
+<li><strong>Two inches of ease in cotton.</strong> Firm fabrics cannot stretch that far; the hat either will not go on or creeps up. Stretch-test the swatch first.</li>
+<li><strong>Counting rounds instead of measuring.</strong> Row gauge varies; five crown rounds in your yarn may be 5.8 inches across, not 6.37. The tape on the flat circle is the truth.</li>
+<li><strong>Height measured flat, worn short.</strong> Height is centre-of-crown to brim along the surface. A folded brim needs its fold crocheted in (about 2.5 extra inches here) or the fold steals your ear coverage.</li>
+<li><strong>Increases stacked in the same place.</strong> Increasing at the same points every round makes a hexagon, not a circle. Stagger where each round's increases fall.</li>
+</ul>
+<h2>Frequently asked questions</h2>
+<details><summary>How do I work out the crown diameter for a hat?</summary><p>Divide the finished hat circumference by π (3.14). A 20-inch finished hat needs a flat crown 6.37 inches across; increase until the circle measures that, then work even.</p></details>
+<details><summary>How much smaller than the head should a crochet hat be?</summary><p>As much as your fabric can comfortably stretch — commonly 1–2 inches for stretchy wool, under an inch for firm cotton. Stretch your swatch: worn at about 40% of its stretch capacity, capped at 12%, is a reliable grip without distortion.</p></details>
+<details><summary>How many stitches for an adult crochet hat?</summary><p>It depends on gauge and ease. At 12 double crochet per 4 inches, a 22-inch head with 10% worn stretch needs 60 stitches. Enter your own gauge above for your yarn.</p></details>
+<details><summary>How much yarn does a crochet hat take?</summary><p>Weigh your swatch. The default adult hat here is about 138 square inches of fabric; at 12 g per 16-square-inch swatch that is roughly 104 g exact, so two 100 g skeins with allowance, most of the second left over. Bulkier yarn and slouch styles take more.</p></details>
+<details><summary>Why is my crown cupping or ruffling?</summary><p>Your stitch shape differs from the standard increase count: a flat circle needs 2π × stitches-per-inch ÷ rows-per-inch increases per round. Too few cups, too many ruffles. Measure the diameter and adjust a round rather than forcing the count.</p></details>
+<h2>Sources &amp; notes</h2>
+<p>Head-size ranges and yarn standards follow the <a href="https://www.craftyarncouncil.com/standards" rel="noopener">Craft Yarn Council standards</a>, in our own words. The stretch-test ease model (worn at 40% of measured capacity, capped at 12%) is our own rule of thumb, stated openly so you can judge it against your fabric; crown and stitch counts are exact arithmetic from your inputs, and yarn is an estimate from your weighed swatch.</p>
+<h2>Related calculators</h2><div class="grid">
+<a class="card" href="/circle-increase-calculator/"><div class="icon"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17" fill="none" stroke="#8a2c4e" stroke-width="3"/><circle cx="24" cy="24" r="10" fill="none" stroke="#c04b6d" stroke-width="3"/><circle cx="24" cy="24" r="3.5" fill="#8a2c4e"/></svg></div><h3>Circle increase calculator</h3><p>Flat circles round by round, increases staggered so it stays round.</p><p class="go">Calculate my circle →</p></a>
+<a class="card" href="/gauge-calculator/"><div class="icon"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="14" width="36" height="20" rx="3" fill="#fbe9ee" stroke="#8a2c4e" stroke-width="2.4"/><path d="M13 14v8M20 14v11M27 14v8M34 14v11M41 14v8" stroke="#8a2c4e" stroke-width="2.4"/></svg></div><h3>Gauge calculator</h3><p>Your gauge vs the pattern's, and which way to change hook.</p><p class="go">Calculate gauge →</p></a>
+<a class="card" href="/yarn-calculator/"><div class="icon"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><circle cx="22" cy="26" r="16" fill="#c04b6d"/><path d="M8 20c9-5 19-5 28 0M7 29c10-6 20-6 30 0M12 38c7-4 14-4 20 0M16 12c-3 9-3 19 1 28M27 11c-2 10-1 20 3 29" stroke="#fdf0f3" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></div><h3>Yarn calculator</h3><p>Exact yarn from a weighed swatch, skeins to buy in one dye lot.</p><p class="go">Calculate yarn →</p></a>
+</div><p>See <a href="/">all crochet calculators</a> on the homepage.</p>
+<p class="updated">Last updated 1 January 2027 · <a href="/about/">About DevTech Labs</a></p>
+<section><h2>Reference</h2><p>For standard head sizes, gauge ranges by yarn weight and hook sizes, see the <a href="https://www.craftyarncouncil.com/standards" rel="noopener">Craft Yarn Council standards</a>.</p></section>
+</div></main>
+<script src="/assets/shared.js" defer></script>
+<script src="/assets/hat.js" defer></script>
+<footer class="site"><div class="wrap">
+<div class="footgrid">
+<div><h3>Crochet Calculators</h3><p>Free swatch-first calculators for blanket size, yarn quantity, gauge, flat circles, granny squares and hats — exact numbers and buy numbers side by side, with a project plan you can copy or print.</p><p class="small">Built by DevTech Labs (Muhammad Hamza).</p></div>
+<div><h3>Calculators</h3><ul><li><a href="/blanket-size-calculator/">Blanket size calculator</a></li><li><a href="/yarn-calculator/">Yarn calculator</a></li><li><a href="/gauge-calculator/">Gauge calculator</a></li><li><a href="/circle-increase-calculator/">Circle increase calculator</a></li><li><a href="/granny-square-calculator/">Granny square calculator</a></li><li><a href="/hat-size-calculator/">Hat size calculator</a></li></ul></div>
+<div><h3>Site</h3><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy-policy/">Privacy policy</a></li><li><a href="/cookie-policy/">Cookie policy</a></li><li><a href="/terms/">Terms &amp; disclaimer</a></li></ul></div>
+</div>
+<p class="small">Estimates only: your swatch, your tension and your yarn label always win over any calculator. Buy yarn in one dye lot. Last updated 1 January 2027.</p>
+<p class="small">© 2026 DevTech Labs · Muhammad Hamza</p>
+</div></footer>
+<script src="/assets/i18n.js?v=20270101hat" defer></script>
+</body>
+</html>
