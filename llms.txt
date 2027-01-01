@@ -1,0 +1,17 @@
+# Crochet Calculators by DevTech Labs
+
+> Free calculators by DevTech Labs (founder: Muhammad Hamza). No sign-up; calculations run in the browser.
+
+## Pages
+- https://crochet.devtechlabs.xyz/
+- https://crochet.devtechlabs.xyz/blanket-size-calculator/
+- https://crochet.devtechlabs.xyz/yarn-calculator/
+- https://crochet.devtechlabs.xyz/gauge-calculator/
+- https://crochet.devtechlabs.xyz/about/
+- https://crochet.devtechlabs.xyz/contact/
+- https://crochet.devtechlabs.xyz/privacy-policy/
+- https://crochet.devtechlabs.xyz/cookie-policy/
+- https://crochet.devtechlabs.xyz/terms/
+- https://crochet.devtechlabs.xyz/circle-increase-calculator/
+- https://crochet.devtechlabs.xyz/granny-square-calculator/
+- https://crochet.devtechlabs.xyz/hat-size-calculator/
